@@ -11,18 +11,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f3faf8;--card:#ffffff;--soft:#e9f6f3;--soft2:#fff4e6;
-  --ink:#123a3d;--mut:#4b6669;--dim:#5f777a;
+  --bg:#eefaf8;--card:#ffffff;--soft:#e2f5f1;--soft2:#ffefe0;
+  --ink:#0b3b3a;--mut:#45625f;--dim:#55706d;
   --line:rgba(16,105,106,.12);--line2:rgba(16,105,106,.22);
-  --teal:#0ab8a6;--teal2:#10696a;--tealtx:#0c6f69;--org:#e8872b;--org2:#b9561c;--yel:#fbb161;--cream:#fff7ea;
+  --teal:#0ab8a6;--teal2:#0b3b3a;--tealtx:#0c6f69;--org:#f08a3c;--org2:#b9561c;--yel:#fbb161;
   --r:28px;--r2:20px;--r3:14px;
   --sh:0 1px 2px rgba(18,58,61,.05),0 14px 34px -16px rgba(18,58,61,.22);
   --sh2:0 2px 6px rgba(18,58,61,.06),0 30px 60px -28px rgba(16,105,106,.40);
   --head:"Sora",system-ui,sans-serif;--sans:"Plus Jakarta Sans",system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}.aurora{overflow:hidden}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%}
 [hidden]{display:none!important}
 a{color:inherit}
@@ -64,7 +64,7 @@ section{position:relative;z-index:1;padding:80px 0}
 nav{position:fixed;top:12px;left:0;right:0;z-index:50;transition:top .25s}
 nav .bar{display:flex;align-items:center;gap:24px;height:62px;padding:0 10px 0 12px;border-radius:999px;transition:background .25s,box-shadow .25s}
 nav.scr .bar{background:rgba(255,255,255,.96);box-shadow:var(--sh)}
-.logo{display:flex;align-items:center;background:var(--cream);border-radius:999px;padding:6px 14px;height:44px}
+.logo{display:flex;align-items:center;background:#fff;box-shadow:0 4px 14px -8px rgba(11,59,58,.35);border-radius:999px;padding:6px 14px;height:44px}
 .logo img{height:30px;width:auto}
 nav .links{display:flex;gap:4px;margin-left:auto}
 nav .links a{font:600 14px/1 var(--sans);text-decoration:none;color:var(--mut);padding:10px 14px;border-radius:999px;transition:background .2s,color .2s}
@@ -117,7 +117,7 @@ nav .btn{min-height:44px;font-size:14px;padding:0 18px}
 .lk img{flex:none;width:88px;height:88px;object-fit:cover;border-radius:22px}
 .lk h3{font-size:17px}
 .lk p{color:var(--mut);font-size:15px;margin-top:4px;line-height:1.5}
-.closing{display:flex;justify-content:space-between;align-items:center;gap:16px 24px;flex-wrap:wrap;margin-top:28px;padding:20px 24px;border-radius:var(--r);background:linear-gradient(110deg,#10696a,#0d8a81);color:#fff}
+.closing{display:flex;justify-content:space-between;align-items:center;gap:16px 24px;flex-wrap:wrap;margin-top:28px;padding:20px 24px;border-radius:var(--r);background:radial-gradient(circle at 92% 20%,rgba(240,138,60,.35),transparent 40%),linear-gradient(110deg,#0b3b3a,#0d6b66);color:#fff}
 .closing p{font:600 19px/1.4 var(--head)}
 .closing p span{color:#ffd59e}
 .closing .link{background:#fff}
@@ -198,27 +198,39 @@ nav .btn{min-height:44px;font-size:14px;padding:0 18px}
 .spec .btn{margin-top:14px;min-height:46px;width:100%;font-size:14px}
 
 /* lokasi */
-.loc{display:grid;grid-template-columns:430px 1fr;gap:44px;align-items:start}
-.radar{position:relative;aspect-ratio:1;border-radius:36px;background:radial-gradient(circle at 50% 50%,#fff 0,#eef8f6 70%);border:1px solid var(--line);box-shadow:var(--sh2);overflow:hidden}
-.radar svg{position:absolute;inset:0;width:100%;height:100%}
-.radar .rl{position:absolute;font:600 12px/1 var(--sans);color:var(--tealtx);background:rgba(255,255,255,.92);padding:4px 8px;border-radius:99px;transform:translateX(-50%)}
-.pin{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:#fff;font:700 13px/30px var(--sans);text-align:center;color:var(--tealtx);box-shadow:0 4px 12px -4px rgba(16,105,106,.45);transition:background .2s,color .2s,transform .2s;z-index:2}
-.pin.on{background:var(--teal2);color:#fff;transform:scale(1.15)}
-.center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;text-align:center}
-.center i{display:block;width:22px;height:22px;border-radius:50%;background:var(--org);margin:0 auto;box-shadow:0 0 0 8px rgba(232,135,43,.2),0 0 0 18px rgba(232,135,43,.08)}
-.center span{display:block;margin-top:14px;font:700 13px/1.2 var(--sans);color:var(--ink);background:#fff;padding:5px 12px;border-radius:99px;box-shadow:var(--sh)}
-.routes{display:grid;gap:8px}
-.rt{display:grid;grid-template-columns:34px 1fr auto;gap:14px;align-items:center;padding:10px 12px 10px 10px;border-radius:18px;background:var(--card);border:1px solid var(--line);transition:border-color .2s,box-shadow .2s,transform .2s;cursor:default}
-.rt:hover,.rt.on{border-color:rgba(10,184,166,.5);box-shadow:var(--sh);transform:translateX(2px)}
-.rt .n{width:30px;height:30px;border-radius:50%;background:var(--soft);font:700 13px/30px var(--sans);text-align:center;color:var(--tealtx)}
-.rt.on .n{background:var(--teal2);color:#fff}
+.loc{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}
+.mapc{position:relative;border-radius:32px;background:rgba(255,255,255,.92);border:1px solid var(--line);box-shadow:var(--sh2),0 0 0 8px rgba(10,184,166,.06);padding:12px}
+.mapc::before{content:"";position:absolute;right:-30px;top:-30px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(240,138,60,.28),transparent 70%);z-index:-1;pointer-events:none}
+.mapc .mtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:4px 4px 12px}
+.mapc .live{display:inline-flex;align-items:center;gap:8px;font:600 13px/1.3 var(--sans);color:var(--tealtx)}
+.mapc .live i{width:8px;height:8px;border-radius:50%;background:var(--org);box-shadow:0 0 0 4px rgba(240,138,60,.2)}
+.mframe{position:relative;border-radius:22px;overflow:hidden;background:#fff8ee;border:1px solid var(--line)}
+.mframe img{width:100%;height:auto;display:block}
+.zoomb{display:block;width:100%;position:relative;cursor:zoom-in}
+.zoomb span{position:absolute;right:10px;bottom:10px;font:600 13px/1 var(--sans);color:#fff;background:rgba(11,59,58,.88);padding:8px 12px;border-radius:99px}
+.pan{overflow:auto;max-height:62vh;border-radius:18px;border:1px solid var(--line);-webkit-overflow-scrolling:touch}
+.pan img{width:max(100%,1000px);max-width:none;height:auto}
+.mframe iframe{display:block;width:100%;aspect-ratio:1920/1620;border:0}
+.mbot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 4px 2px}
+.mbot p{font-size:15px;color:var(--mut);line-height:1.45}
+.mbot p b{color:var(--ink)}
+.gmap{min-height:46px;font-size:14px;padding:0 18px}
+.routes{display:grid;gap:14px}
+.rgrp{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:14px 14px 8px;box-shadow:var(--sh)}
+.rgrp h3{display:flex;align-items:center;gap:10px;font-size:16px;margin:0 2px 8px}
+.rgrp h3 .ic{width:32px;height:32px;border-radius:11px;background:var(--soft);display:grid;place-items:center}
+.rgrp h3 svg{width:18px;height:18px;stroke:var(--tealtx);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rt{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:9px 4px;border-top:1px solid var(--line)}
 .rt b{font-weight:700;font-size:15px}
 .rt small{display:block;color:var(--dim);font-size:13px;line-height:1.4}
-.rt .t{font:700 14px/1 var(--sans);color:var(--ink);white-space:nowrap;background:var(--soft2);padding:8px 12px;border-radius:99px}
+.rt .t{font:700 14px/1 var(--sans);color:#7a3510;white-space:nowrap;background:var(--soft2);padding:8px 12px;border-radius:99px;box-shadow:0 0 14px -4px rgba(240,138,60,.45)}
+.rt .t.far{color:var(--mut);background:#eef3f2;box-shadow:none}
+.rnote{font-size:15px;color:var(--mut);padding:12px 16px;border-radius:20px;background:linear-gradient(110deg,rgba(10,184,166,.10),rgba(240,138,60,.12));border:1px solid var(--line)}
+.rnote b{color:var(--ink)}
 .strat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
-.strat figure{border-radius:var(--r2);overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh)}
-.strat img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;max-width:150px;margin:0 auto}
-.strat figcaption{font:600 14px/1.3 var(--sans);padding:10px 12px;color:var(--ink)}
+.strat figure{display:flex;align-items:center;gap:12px;padding:8px 14px 8px 8px;border-radius:var(--r2);background:var(--card);border:1px solid var(--line);box-shadow:var(--sh)}
+.strat img{flex:none;width:64px;height:64px;object-fit:cover;border-radius:14px}
+.strat figcaption{font:600 15px/1.3 var(--sans);color:var(--ink)}.strat figcaption small{display:block;font:500 13px/1.3 var(--sans);color:var(--dim)}
 .commute{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;padding:28px;border-radius:32px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh2)}
 .commute h3{font-size:26px;margin:14px 0 20px}
 .cbars .row{margin-bottom:16px}
@@ -286,7 +298,7 @@ form.done .thanks{display:block}
 
 /* footer */
 footer{position:relative;z-index:1;padding:20px 0 110px}
-footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px;padding:32px;border-radius:32px;background:#103c3f;color:#e8f4f2}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px;padding:32px;border-radius:32px;background:#0b3b3a;color:#e8f4f2}
 footer p,footer a{color:#bcd6d3;font-size:15px;text-decoration:none}
 footer a:hover{color:#fff}
 footer b{display:block;margin-bottom:8px;font-family:var(--head);font-weight:600}
@@ -351,7 +363,6 @@ dialog[open]{animation:dIn .3s cubic-bezier(.2,.8,.2,1)}
   .hero .wrap,.fin,.loc,.faq,.reg,.commute{grid-template-columns:1fr}
   .hero{min-height:0}
   .bp{grid-template-columns:1fr;padding:76px 44px 56px}
-  .loc .radar{max-width:440px}
   .langka{grid-template-columns:1fr 1fr}
   .float.f1{left:-10px}.float.f2{right:-10px}
   .keys .wrap{grid-template-columns:repeat(3,1fr)}
@@ -410,13 +421,17 @@ dialog[open]{animation:dIn .3s cubic-bezier(.2,.8,.2,1)}
   .bp .modes{left:50%;transform:translateX(-50%)}
   .sheet{border-radius:20px;padding:8px}
   .strat{grid-template-columns:1fr 1fr}
+  .strat figure{gap:10px;padding:6px 10px 6px 6px}
+  .strat img{width:46px;height:46px;border-radius:12px}
+  .strat figcaption small{font-size:12px}
   .commute{padding:18px;border-radius:28px}
   .commute h3{font-size:22px}
   .cbars .lab{font-size:15px;flex-wrap:wrap}
   .fgrid{grid-template-columns:repeat(3,1fr);gap:8px}
   .fc{padding:6px;border-radius:18px}
   .fextra{grid-template-columns:1fr}
-  .rt{grid-template-columns:32px 1fr auto;gap:10px}
+  .mapc{padding:8px;border-radius:26px}
+  .mframe{border-radius:18px}
   form{padding:20px;border-radius:28px}
   footer .wrap{grid-template-columns:1fr;padding:24px;border-radius:28px}
   .mbar{display:flex;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:40;gap:8px;padding:8px;background:#fff;border-radius:999px;box-shadow:0 14px 34px -12px rgba(16,60,63,.45);border:1px solid var(--line);transform:translateY(140%);transition:transform .3s}
@@ -434,7 +449,7 @@ dialog[open]{animation:dIn .3s cubic-bezier(.2,.8,.2,1)}
 }
 @media (pointer:coarse),(prefers-reduced-motion:reduce){
   dialog[open]{animation:none}
-  .fc:hover,.key:hover,.rt:hover{transform:none}
+  .fc:hover,.key:hover{transform:none}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -587,26 +602,29 @@ dialog[open]{animation:dIn .3s cubic-bezier(.2,.8,.2,1)}
     <div class="head">
       <span class="chip rv"><span class="dot"></span>Jl. Jenderal Basuki Rachmat No. 1A</span>
       <h2 class="rv d1">Lokasi Strategis, 5 Menit ke KRL</h2>
-      <p class="sub rv d2">Dilalui Transjakarta dan sejalur Kasablanka–Tebet. Waktu tempuh di bawah ini perkiraan dari kawasan Bassura City.</p>
+      <p class="sub rv d2">Keluar dari unit, tinggal pilih mau naik KRL, lewat tol, atau Transjakarta. Waktu tempuh di bawah adalah perkiraan dari kawasan Bassura City.</p>
     </div>
     <div class="loc">
-      <div class="radar rv" id="radar">
-        <svg viewBox="0 0 400 400" aria-hidden="true">
-          <circle cx="200" cy="200" r="160" fill="rgba(10,184,166,.05)" stroke="rgba(10,184,166,.28)" stroke-dasharray="3 7"/>
-          <circle cx="200" cy="200" r="110" fill="rgba(10,184,166,.06)" stroke="rgba(10,184,166,.25)"/>
-          <circle cx="200" cy="200" r="70" fill="rgba(251,177,97,.12)" stroke="rgba(232,135,43,.25)"/>
-        </svg>
-        <span class="rl" style="left:50%;top:29.5%">5 mnt</span>
-        <span class="rl" style="left:50%;top:19.5%">7 mnt</span>
-        <span class="rl" style="left:50%;top:7%">10 mnt</span>
-        <div class="center"><i></i><span>Seravia</span></div>
+      <div class="mapc rv" id="mapc">
+        <div class="mtop">
+          <span class="live"><i></i>Seravia, Bassura City</span>
+          <div class="tog" role="tablist" aria-label="Jenis peta"><button class="on" data-mp="img">Peta transportasi</button><button data-mp="osm">Peta jalan</button></div>
+        </div>
+        <div class="mframe">
+          <button class="zoomb" id="mapZoom" data-open="dZoom" aria-label="Perbesar peta transportasi"><img id="mapImg" src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-peta-transportasi-jx44wx.jpg" alt="Peta transportasi resmi sekitar Seravia: stasiun KRL, LRT, MRT, tol, dan Bandara Halim" width="1920" height="1620" loading="lazy"><span>Perbesar peta</span></button>
+          <iframe id="mapOsm" hidden title="Peta lokasi Seravia Bassura City" loading="lazy" data-src="https://www.openstreetmap.org/export/embed.html?bbox=106.845%2C-6.245%2C106.915%2C-6.200&amp;layer=mapnik&amp;marker=-6.2233%2C106.8806"></iframe>
+        </div>
+        <div class="mbot">
+          <p><b>Jl. Jenderal Basuki Rachmat No. 1A</b><br>Jatinegara, Jakarta Timur</p>
+          <a class="btn sec gmap" href="https://www.google.com/maps/search/?api=1&amp;query=-6.2233,106.8806" target="_blank" rel="noopener">Buka di Google Maps <span class="ar">↗</span></a>
+        </div>
       </div>
       <div>
-        <div class="routes rv" id="routes"></div>
-        <div class="lnks rv"><button class="link" data-open="dPeta">Buka peta area: transportasi, RS, kampus, mal →</button></div>
-        <div class="strat rv" id="strat"></div>
+        <div class="routes rv d1" id="routes"></div>
+        <div class="lnks rv"><button class="link" data-open="dPeta">Peta RS, kampus &amp; mal di sekitar →</button></div>
       </div>
     </div>
+    <div class="strat rv" id="strat"></div>
 
     <div class="commute rv" id="commute">
       <div>
@@ -777,9 +795,13 @@ dialog[open]{animation:dIn .3s cubic-bezier(.2,.8,.2,1)}
 <dialog id="dPeta"><div class="dh"><div><span class="chip"><span class="dot"></span>Peta area</span><h3>Yang ada di sekitar Bassura City</h3></div><button class="x" aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="dtabs" id="poiTabs"></div>
-    <img class="mapimg" id="poiImg" src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-peta-transportasi-jx44wx.jpg" alt="Peta area sekitar Bassura City" width="1200" height="900">
+    <img class="mapimg" id="poiImg" src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-peta-transportasi-jx44wx.jpg" alt="Peta area sekitar Bassura City" width="1920" height="1620">
     <ul class="poil" id="poiList"></ul>
   </div></dialog>
+
+<dialog id="dZoom"><div class="dh"><div><span class="chip"><span class="dot"></span>Peta transportasi</span><h3>Stasiun, tol & bandara di sekitar Seravia</h3><p class="ast" style="margin-top:6px">Geser peta untuk melihat bagian lain.</p></div><button class="x" aria-label="Tutup">×</button></div>
+  <div class="db"><div class="pan"><img loading="lazy" src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-peta-transportasi-jx44wx.jpg" alt="Peta transportasi resmi sekitar Seravia, ukuran besar" width="1920" height="1620"></div>
+  <div class="cta" style="margin-top:14px"><a class="btn sec" href="https://www.google.com/maps/search/?api=1&amp;query=-6.2233,106.8806" target="_blank" rel="noopener">Buka di Google Maps <span class="ar">↗</span></a></div></div></dialog>
 
 <dialog id="dDenah"><div class="dh"><div><span class="chip"><span class="dot"></span>Denah</span><h3 id="ddH">Studio</h3></div><button class="x" aria-label="Tutup">×</button></div>
   <div class="db ddbody"><img id="ddImg" src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-tipe-studio-denah-baru-ic2mil.png" alt="" width="726" height="781"></div></dialog>
@@ -846,18 +868,19 @@ $$('.ut').forEach(b=>b.onclick=()=>{ui=+b.dataset.i;renderU()});
 $$('.modes button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;renderU()});
 renderU();
 
-/* routes + map rings (arah perkiraan) */
-const R=[['KRL Jatinegara','Stasiun KRL',5,45],['KRL Tebet','Stasiun KRL',5,280],['Tol Becakayu','Akses tol',5,200],['Tol Dalam Kota','Akses tol',5,240],['Tol JORR','Akses tol',7,150],['Bandara Halim','Penerbangan domestik',7,180],['LRT Cawang','Stasiun LRT',10,215],['Whoosh Halim','Kereta cepat Jakarta–Bandung',10,165],['Soekarno-Hatta','Bandara internasional',45,300]];
-const rad={5:35,7:55,10:80,45:92};
-const radar=$('#radar');
-R.forEach((r,i)=>{const a=(r[3]-90)*Math.PI/180,d=rad[r[2]]/2;
-  const p=document.createElement('span');p.className='pin';p.textContent=i+1;p.dataset.i=i;
-  p.style.left=(50+d*Math.cos(a))+'%';p.style.top=(50+d*Math.sin(a))+'%';radar.appendChild(p)});
-$('#routes').innerHTML=R.map((r,i)=>`<div class="rt" data-i="${i}"><span class="n">${i+1}</span><div><b>${r[0]}</b><small>${r[1]}</small></div><span class="t">±${r[2]} menit</span></div>`).join('');
-const hl=i=>{$$('.pin').forEach(p=>p.classList.toggle('on',p.dataset.i==i));$$('.rt').forEach(p=>p.classList.toggle('on',p.dataset.i==i))};
-$$('.rt,.pin').forEach(el=>{el.addEventListener('mouseenter',()=>hl(el.dataset.i));el.addEventListener('click',()=>hl(el.dataset.i))});
-$('#routes').addEventListener('mouseleave',()=>hl(-1));
-$('#strat').innerHTML=[['Kota Kasablanka',1],['Kuningan City',2],['Rasuna Said',3],['Sudirman',4]].map(([n,i])=>`<figure><img src="assets/crops/strat-${i}.jpg" alt="${n}" width="150" height="150" loading="lazy"><figcaption>${n}</figcaption></figure>`).join('');
+/* routes + map */
+const IC={kereta:'<svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="14" rx="3"/><path d="M6 11h12M9 21l1.5-4M15 21l-1.5-4"/></svg>',
+tol:'<svg viewBox="0 0 24 24"><path d="M8 3 5 21M16 3l3 18M12 4v3M12 11v3M12 18v2"/></svg>',
+udara:'<svg viewBox="0 0 24 24"><path d="M2 16l20-6-2-3-6 2-6-5-2 1 3 5-5 2-2-2-1 1z"/><path d="M3 21h18"/></svg>'};
+const R=[['kereta','Kereta',[['KRL Jatinegara & Tebet','Stasiun KRL',5],['LRT Cawang','Stasiun LRT',10],['Whoosh Halim','Kereta cepat Jakarta–Bandung',10]]],
+['tol','Tol',[['Tol Becakayu & Dalam Kota','Pintu tol terdekat',5],['Tol JORR','Lingkar luar Jakarta',7]]],
+['udara','Bandara',[['Bandara Halim PK','Penerbangan domestik',7],['Soekarno-Hatta','Bandara internasional',45]]]];
+$('#routes').innerHTML=R.map(([k,h,l])=>`<div class="rgrp"><h3><span class="ic">${IC[k]}</span>${h}</h3>${l.map(r=>`<div class="rt"><div><b>${r[0]}</b><small>${r[1]}</small></div><span class="t${r[2]>20?' far':''}">±${r[2]} menit</span></div>`).join('')}</div>`).join('')+'<p class="rnote"><b>Dilalui Transjakarta</b> dan sejalur Kasablanka–Tebet. Mall@Bassura cukup jalan kaki dari unit.</p>';
+$$('#mapc [data-mp]').forEach(b=>b.onclick=()=>{const osm=b.dataset.mp==='osm',f=$('#mapOsm');
+  $$('#mapc [data-mp]').forEach(x=>x.classList.toggle('on',x===b));
+  f.hidden=!osm;$('#mapZoom').hidden=osm;if(osm&&!f.getAttribute('src'))requestAnimationFrame(()=>f.src=f.dataset.src)});
+$('#mapZoom').addEventListener('click',()=>setTimeout(()=>{const p=$('#dZoom .pan');p.scrollLeft=(p.scrollWidth-p.clientWidth)*.5;p.scrollTop=(p.scrollHeight-p.clientHeight)*.4},60));
+$('#strat').innerHTML=[['Kota Kasablanka',1],['Kuningan City',2],['Rasuna Said',3],['Sudirman',4]].map(([n,i])=>`<figure><img src="assets/crops/strat-${i}.jpg" alt="${n}" width="150" height="150" loading="lazy"><figcaption><small>Akses mudah ke</small>${n}</figcaption></figure>`).join('');
 
 /* peta dialog */
 const POI={'Transportasi':['transportasi-jx44wx',['Tol Becakayu','Tol Dalam Kota','Tol Jakarta-Cikampek','St. KRL Jatinegara','St. KRL Tebet','St. KRL Cawang','St. LRT Cawang','St. Halim (Whoosh & LRT)','Bandara Halim PK']],

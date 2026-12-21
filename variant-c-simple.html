@@ -3,287 +3,333 @@
 <head>
 <meta charset="UTF-8">
 <meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seravia at Bassura City · Apartemen Subsidi FLPP di Jakarta Timur</title>
+<title>Seravia at Bassura City · Apartemen Subsidi di Jakarta Timur</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fbf7f1;--sand:#f4ebdf;--card:#fffdf9;--ink:#2f2a26;--mut:#6b6158;--line:#eadccb;--acc:#e8872b;--acc2:#f19a48;--teal:#10696a;--teal-s:#e3efec;--sh:0 14px 34px -20px rgba(140,80,30,.35);--ease:cubic-bezier(.25,.6,.3,1)}
+:root{
+  --bg:#eeeae4;--bg2:#e6e1d9;--paper:#f6f3ee;--ink:#2b2926;--mut:#5c5750;--line:#d5cec3;--line2:#c4bcaf;
+  --sage:#7a8b6f;--sage-d:#4f5f46;--sage-s:#dfe3d6;--cta:#e8872b;--cta-h:#f0994a;
+  --ease:cubic-bezier(.25,.6,.3,1)
+}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:76px}
-body{font:400 17px/1.7 'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
-h1,h2,h3{font-family:Nunito,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-weight:800;letter-spacing:-.015em;line-height:1.15;color:var(--ink)}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:72px}
+body{font:300 18px/1.75 'DM Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:300;letter-spacing:-.025em;line-height:1.1;color:var(--ink);text-wrap:balance}
+b,strong{font-weight:500}
 img{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-section{padding:120px 0}
-section.alt{background:var(--sand)}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 14px 'Plus Jakarta Sans',sans-serif;color:var(--teal)}
-.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
-h2{font-size:clamp(32px,4.2vw,50px);margin-top:14px;max-width:760px}
-h2.sm{font-size:clamp(30px,3.5vw,42px)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+section{padding:168px 0;border-top:1px solid var(--line)}
+section.tone{background:var(--bg2)}
 .nw{white-space:nowrap}
-h1,h2,h3,.dlg h3{text-wrap:balance}
-::placeholder{color:#a3998f}
-.lead{font-size:clamp(18px,1.6vw,20px);color:var(--mut);margin-top:18px;max-width:560px}
-.center{text-align:center}.center h2,.center .lead{margin-left:auto;margin-right:auto}
-.note{font-size:13.5px;color:var(--mut);margin-top:18px}
 
-/* buttons / links */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--acc);color:var(--ink);text-decoration:none;font:700 16px 'Plus Jakarta Sans',sans-serif;padding:16px 30px;border-radius:999px;box-shadow:0 10px 24px -14px rgba(200,100,20,.7);transition:background .3s,box-shadow .3s}
-.btn:hover{background:var(--acc2);box-shadow:0 14px 28px -14px rgba(200,100,20,.8)}
-.more{display:inline-flex;align-items:center;gap:8px;font:700 16px 'Plus Jakarta Sans',sans-serif;color:var(--teal);text-decoration:none;padding:12px 22px;border-radius:999px;background:var(--teal-s);transition:background .25s}
-.more:hover{background:#d3e7e2}
-.actions{display:flex;gap:12px 14px;align-items:center;flex-wrap:wrap;margin-top:34px}
-.center .actions{justify-content:center}
+/* small-caps label */
+.lbl{display:flex;align-items:center;gap:14px;font:500 15px/1 'DM Sans',sans-serif;font-variant-caps:all-small-caps;letter-spacing:.14em;color:var(--sage-d)}
+.lbl::before{content:"";width:28px;height:1px;background:var(--sage)}
+.lbl i{font-style:normal;color:var(--mut);letter-spacing:.1em}
+h2{font-size:clamp(38px,5.4vw,68px);margin-top:28px;max-width:820px}
+.lead{font-size:clamp(18px,1.7vw,21px);color:var(--mut);margin-top:26px;max-width:540px}
+.note{font-size:14px;color:var(--mut);margin-top:28px;font-weight:400}
 
-/* reveal: gentle fade */
-.rv{opacity:0;transition:opacity 1.1s var(--ease)}
-.rv.in{opacity:1}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--cta);color:var(--ink);text-decoration:none;font:500 16px 'DM Sans',sans-serif;padding:17px 30px;border-radius:4px;transition:background .3s}
+.btn:hover{background:var(--cta-h)}
+.btn::after{content:"→";font-weight:400;transition:transform .3s var(--ease)}
+.btn:hover::after{transform:translateX(4px)}
+.ln{display:inline-flex;align-items:center;gap:10px;font:500 16px 'DM Sans',sans-serif;color:var(--ink);text-decoration:none;padding:10px 0;border-bottom:1px solid var(--ink);transition:color .25s,border-color .25s}
+.ln:hover{color:var(--sage-d);border-color:var(--sage)}
+.ln::after{content:"+";font-weight:300;font-size:19px;line-height:1;color:var(--sage-d)}
+a.ln::after{content:"↗";font-size:15px}
+a.ln[href^="#"]::after{content:"↓"}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:18px 34px;margin-top:48px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
+.rv.in{opacity:1;transform:none}
 .d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+.rule{height:1px;background:var(--line2);transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--ease)}
+.rule.in{transform:none}
 
 /* nav */
-nav{position:fixed;inset:0 0 auto;z-index:40;background:rgba(251,247,241,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:box-shadow .3s}
-nav.scr{box-shadow:0 6px 20px -14px rgba(120,70,30,.35)}
-nav .wrap{display:flex;align-items:center;height:68px;gap:32px}
-nav .logo img{height:34px;width:auto}
-nav .links{display:flex;gap:26px;margin-left:auto;font-size:15px}
+nav{position:fixed;inset:0 0 auto;z-index:40;background:var(--bg);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.scr{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;height:68px;gap:34px}
+nav .logo img{height:30px;width:auto}
+nav .links{display:flex;gap:30px;margin-left:auto;font-size:15px;font-weight:400}
 nav .links a{text-decoration:none;color:var(--mut);transition:color .2s}
 nav .links a:hover{color:var(--ink)}
-nav .cta{font:700 14px 'Plus Jakarta Sans',sans-serif;color:var(--ink);text-decoration:none;background:var(--acc);padding:10px 18px;border-radius:999px;transition:background .25s}
-nav .cta:hover{background:var(--acc2)}
+nav .cta{font:500 14.5px 'DM Sans',sans-serif;color:var(--ink);text-decoration:none;background:var(--cta);padding:10px 16px;border-radius:4px;transition:background .25s}
+nav .cta:hover{background:var(--cta-h)}
 @media(max-width:900px){nav .links{display:none}nav .cta{margin-left:auto}}
 
 /* hero */
-.hero{padding:150px 0 110px}
-.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:64px;align-items:center}
-.hero h1{font-size:clamp(42px,5.2vw,66px);font-weight:900}
-.hero h1 span{color:var(--teal)}
-.hero .lead{max-width:500px;color:var(--ink);font-size:clamp(18px,1.7vw,21px)}
-.hero .lead b{font-weight:700}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.chips span{font-size:14.5px;font-weight:600;background:var(--card);color:var(--ink);padding:7px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line)}
-.hero figure{justify-self:end;width:100%;max-width:400px;aspect-ratio:355/460;overflow:hidden;border-radius:28px;background:var(--sand);box-shadow:var(--sh)}
-.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
-.hero figcaption{font-size:13.5px;color:var(--mut);margin-top:14px}
-.hero .ph{display:flex;flex-direction:column;align-items:flex-end}
-.tag{display:inline-flex;align-items:center;gap:10px;font:700 14px 'Plus Jakarta Sans',sans-serif;color:var(--teal);margin-bottom:24px}
-.tag img{width:24px;height:auto}
+.hero{border-top:0;padding:200px 0 150px;min-height:100svh;display:flex;align-items:center}
+.hero .wrap{width:100%}
+.hero .top{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:end}
+.hero h1{font-size:clamp(46px,7.2vw,96px);margin-top:34px;max-width:780px}
+.hero h1 em{font-style:normal;color:var(--sage-d)}
+.hero .lead{color:var(--ink);max-width:520px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 0;margin-top:30px;font-size:16px;font-weight:400;color:var(--ink)}
+.facts span{padding:0 18px;border-left:1px solid var(--line2)}
+.facts span:first-child{padding-left:0;border-left:0}
+.hero figure{width:240px;margin:0}
+.hero figure .im{width:240px;height:240px;border-radius:4px;overflow:hidden;background:var(--bg2)}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.hero figcaption{font-size:14px;color:var(--mut);margin-top:12px;font-weight:400}
+.hero .note{margin-top:22px}
 
 /* numbers */
-.nums{padding:100px 0}
-.nums .row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.nums .row>div{background:var(--card);border-radius:24px;padding:30px 28px;box-shadow:var(--sh)}
-.nums .row b{display:block;font:900 clamp(54px,7vw,88px)/1 Nunito,sans-serif;letter-spacing:-.03em;color:var(--teal)}
-.nums .row b sup{font-size:.36em;color:var(--acc);vertical-align:top;margin-left:2px}
-.nums .row b small{font-size:.42em;letter-spacing:0;margin-left:4px}
-.nums .row span{display:block;margin-top:12px;color:var(--mut);font-size:16px}
-.who{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;background:var(--teal-s);border-radius:24px;padding:24px 28px}
-.who p{max-width:640px}
-.who p b{color:var(--teal)}
-.who .more{background:var(--card)}.who .more:hover{background:#fff}
+.nums .rows{margin-top:72px}
+.nums .r{display:grid;grid-template-columns:260px 1fr;align-items:baseline;gap:28px;padding:30px 0;border-top:1px solid var(--line2)}
+.nums .r:last-child{border-bottom:1px solid var(--line2)}
+.nums .r b{font:300 clamp(64px,8vw,104px)/1 'DM Sans',sans-serif;letter-spacing:-.045em;color:var(--ink)}
+.nums .r b sup{font-size:.3em;color:var(--sage-d);vertical-align:top;margin-left:4px;letter-spacing:0}
+.nums .r b small{font-size:.34em;letter-spacing:-.01em;margin-left:6px;font-weight:400}
+.nums .r p{font-size:19px;color:var(--ink);font-weight:400}
+.nums .r p span{display:block;font-size:16px;color:var(--mut);font-weight:300}
 
-/* about */
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:64px}
+/* who */
+.who ol{list-style:none;margin-top:64px;max-width:720px;counter-reset:w}
+.who li{counter-increment:w;display:grid;grid-template-columns:64px 1fr;gap:12px;padding:20px 0;border-top:1px solid var(--line2);font-size:19px;font-weight:400}
+.who li:last-child{border-bottom:1px solid var(--line2)}
+.who li::before{content:"0" counter(w);font-size:14px;color:var(--sage-d);font-weight:500;letter-spacing:.06em;padding-top:5px}
+
+/* keunggulan */
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:88px}
 .trio figure{margin:0}
-.trio .im{aspect-ratio:316/240;overflow:hidden;border-radius:22px;background:var(--sand)}
+.trio .im{width:132px;height:132px;border-radius:4px;overflow:hidden;background:var(--bg2)}
 .trio img{width:100%;height:100%;object-fit:cover}
-.trio figcaption{margin-top:16px;font-size:16px;color:var(--mut)}
-.trio figcaption b{display:block;color:var(--ink);font:800 19px Nunito,sans-serif;margin-bottom:2px}
+.trio figcaption{margin-top:24px;font-size:17px;color:var(--mut)}
+.trio figcaption b{display:block;color:var(--ink);font-size:20px;font-weight:400;margin-bottom:4px}
 
 /* cicilan */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
-.split figure{aspect-ratio:512/498;max-width:470px;overflow:hidden;border-radius:28px;background:var(--bg);box-shadow:var(--sh)}
-.split figure img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.cmp{margin-top:34px;background:var(--card);border-radius:22px;padding:6px 22px}
-.cmp .r{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:16px}
-.cmp .r:last-child{border-bottom:0}
-.cmp .r.h{font:700 14px 'Plus Jakarta Sans',sans-serif;color:var(--mut)}
-.cmp .r.h div:last-child{color:var(--teal)}
-.cmp .r div:first-child{color:var(--mut)}
-.cmp .r div:last-child{font-weight:700}
+.split{display:grid;grid-template-columns:1fr 220px;gap:96px;align-items:start}
+.split figure{margin:12px 0 0}
+.split .im{width:220px;height:220px;border-radius:4px;overflow:hidden}
+.split img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.split figcaption{font-size:14px;color:var(--mut);margin-top:12px;font-weight:400}
+.vs{margin-top:64px;max-width:640px}
+.vs .r{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:18px 0;border-top:1px solid var(--line2);font-size:17px}
+.vs .r:last-child{border-bottom:1px solid var(--line2)}
+.vs .r div:first-child{color:var(--mut)}
+.vs .r div:last-child{font-weight:400}
+.vs .r.h{font-size:15px;font-variant-caps:all-small-caps;letter-spacing:.12em;font-weight:500;padding:12px 0}
+.vs .r.h div:last-child{color:var(--sage-d)}
 
 /* lokasi */
-.times{margin-top:56px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.times li{list-style:none;display:grid;grid-template-columns:96px 1fr;align-items:center;gap:6px 18px;padding:22px 24px;background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--line)}
-.times b{grid-row:span 2;font:900 40px/1 Nunito,sans-serif;letter-spacing:-.02em;color:var(--teal)}
-.times b small{font-size:15px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;color:var(--mut);margin-left:4px;letter-spacing:0}
-.times span{font-size:18px;font-weight:700;line-height:1.35}
-.times em{font-style:normal;font-size:15px;color:var(--mut)}
+.loc{display:grid;grid-template-columns:1.45fr 1fr;gap:64px;margin-top:80px;align-items:start}
+.mapfig{margin:0}
+.mapfig button{display:block;width:100%;padding:0;border:1px solid var(--line2);border-radius:4px;overflow:hidden;background:var(--paper);cursor:zoom-in}
+.mapfig img{width:100%;height:auto;aspect-ratio:1920/1620}
+.mapfig figcaption{display:flex;justify-content:space-between;gap:16px;font-size:14px;color:var(--mut);margin-top:12px;font-weight:400}
+.dest{list-style:none}
+.dest li{display:grid;grid-template-columns:78px 1fr;gap:14px;align-items:baseline;padding:15px 0;border-top:1px solid var(--line2)}
+.dest li:last-child{border-bottom:1px solid var(--line2)}
+.dest b{font-size:30px;font-weight:300;letter-spacing:-.03em;line-height:1}
+.dest b small{font-size:13px;letter-spacing:.02em;color:var(--mut);margin-left:3px;font-weight:400}
+.dest span{font-size:17px;font-weight:400;line-height:1.4}
+.dest em{display:block;font-style:normal;font-size:15px;color:var(--mut);font-weight:300}
+.dest li.k b{font-size:15px;font-weight:500;color:var(--sage-d);letter-spacing:.02em}
+.osm{margin-top:72px}
+.osm .fr{border:1px solid var(--line2);border-radius:4px;overflow:hidden;background:var(--paper);height:380px}
+.osm iframe{display:block;width:100%;height:100%;border:0;filter:saturate(.55) sepia(.12)}
+.osm .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;margin-top:14px;font-size:15px;color:var(--mut);font-weight:400}
 
 /* units */
-.tabs{display:inline-flex;gap:6px;margin-top:44px;background:var(--sand);padding:6px;border-radius:999px}
-.tabs button{padding:11px 22px;font-size:16px;color:var(--mut);border-radius:999px;transition:background .25s,color .25s}
-.tabs button[aria-selected=true]{color:var(--ink);font-weight:700;background:var(--card);box-shadow:0 4px 12px -6px rgba(120,70,30,.4)}
-.unit{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;margin-top:44px;align-items:center}
-.unit figure{aspect-ratio:3/2;overflow:hidden;border-radius:26px;background:var(--sand);box-shadow:var(--sh)}
-.unit figure img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
-.unit h3{font-size:36px}
-.unit .area{font:900 24px Nunito,sans-serif;color:var(--teal);margin-top:8px}
-.unit .area small{font:600 14px 'Plus Jakarta Sans',sans-serif;color:var(--mut);margin-left:6px}
-.unit p{color:var(--mut);margin-top:14px}
-.unit dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin-top:24px;font-size:16px;padding:18px 22px;background:var(--sand);border-radius:18px}
-.unit dt{color:var(--mut)}.unit dd{font-weight:700}
-.unit .actions{margin-top:26px}
-.fade{animation:fd .6s var(--ease)}
-@keyframes fd{from{opacity:.15}}
+.tabs{display:flex;gap:40px;margin-top:64px;border-bottom:1px solid var(--line2)}
+.tabs button{padding:0 0 16px;font-size:18px;color:var(--mut);font-weight:400;position:relative;transition:color .25s}
+.tabs button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--sage);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.tabs button[aria-selected=true]{color:var(--ink)}
+.tabs button[aria-selected=true]::after{transform:none}
+.unit{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;margin-top:64px;align-items:start}
+.unit .im{aspect-ratio:4/3;border-radius:4px;overflow:hidden;background:var(--bg2);max-width:440px}
+.unit img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.unit .area{font-size:clamp(56px,6.4vw,84px);font-weight:300;letter-spacing:-.045em;line-height:1}
+.unit .area small{font-size:18px;letter-spacing:0;margin-left:10px;color:var(--mut);font-weight:400}
+.unit h3{font-size:22px;font-weight:400;letter-spacing:0;margin-top:18px}
+.unit p{color:var(--mut);margin-top:8px;max-width:420px}
+.unit dl{display:grid;grid-template-columns:140px 1fr;margin-top:32px;font-size:16.5px;max-width:420px}
+.unit dt,.unit dd{padding:12px 0;border-top:1px solid var(--line2)}
+.unit dt{color:var(--mut)}.unit dd{font-weight:400}
+.unit .acts{margin-top:36px}
+.fade{animation:fd .7s var(--ease)}
+@keyframes fd{from{opacity:.1}}
 
 /* fasilitas */
-.fgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:56px}
-.fgrid div{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--line);aspect-ratio:1;display:grid;place-items:center;padding:14%;transition:box-shadow .3s}
-.fgrid div:hover{box-shadow:inset 0 0 0 1px var(--line),var(--sh)}
-.fgrid img{width:100%;max-width:120px;height:auto}
+.fgrid{display:grid;grid-template-columns:repeat(6,1fr);margin-top:80px;border-top:1px solid var(--line2);border-left:1px solid var(--line2)}
+.fgrid div{aspect-ratio:1;display:grid;place-items:center;padding:18%;border-right:1px solid var(--line2);border-bottom:1px solid var(--line2);transition:background .3s}
+.fgrid div:hover{background:var(--paper)}
+.fgrid img{width:100%;max-width:110px;height:auto;filter:saturate(.5) sepia(.08)}
+.plain{margin-top:36px;font-size:17px;color:var(--mut);max-width:640px}
 
 /* faq */
-.faq{max-width:820px}
-.faq details{background:var(--card);border-radius:18px;margin-bottom:10px;padding:0 24px}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font:700 17.5px/1.45 'Plus Jakarta Sans',sans-serif}
+.faq-wrap{display:grid;grid-template-columns:1fr 1.7fr;gap:80px;align-items:start}
+.faq details{border-top:1px solid var(--line2)}
+.faq details:last-child{border-bottom:1px solid var(--line2)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;padding:22px 0;font-size:18px;font-weight:400;line-height:1.45}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;margin-top:-2px;background:linear-gradient(var(--teal),var(--teal)) center/12px 2px no-repeat,linear-gradient(var(--teal),var(--teal)) center/2px 12px no-repeat,var(--teal-s);transition:transform .3s var(--ease)}
+.faq summary::after{content:"+";flex:none;font-size:24px;font-weight:300;line-height:1;color:var(--sage-d);transition:transform .35s var(--ease)}
 .faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{color:var(--mut);padding:0 20px 22px 0;max-width:680px;font-size:16px}
-.faq-wrap{display:grid;grid-template-columns:1fr 2fr;gap:56px;align-items:start}
+.faq details p{color:var(--mut);padding:0 40px 26px 0;font-size:17px}
 
 /* form */
-.form{max-width:560px;margin:48px auto 0;text-align:left;background:var(--card);border-radius:28px;padding:40px;box-shadow:var(--sh)}
-.f{margin-bottom:20px}
-.f label{display:block;font-size:15px;font-weight:600;color:var(--ink);margin-bottom:8px}
-.f input,.f select{width:100%;font:400 17px 'Plus Jakarta Sans',sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);padding:13px 18px;border-radius:14px;outline:none;transition:border-color .25s;-webkit-appearance:none;appearance:none}
-.f select{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236b6158' stroke-width='1.5'/%3E%3C/svg%3E") right 18px center no-repeat}
-.f input:focus,.f select:focus{border-color:var(--acc)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.chk{display:flex;gap:12px;font-size:15px;color:var(--mut);margin:6px 0 28px;align-items:flex-start}
-.chk input{margin-top:5px;accent-color:var(--teal);width:17px;height:17px;flex:none}
-.form .btn{width:100%}
-.thanks{display:none;text-align:center;padding:24px 0}
-.thanks img{width:44px;margin:0 auto 14px}
-.thanks h3{font-size:30px}.thanks p{color:var(--mut);margin-top:10px}
+.formwrap{display:grid;grid-template-columns:1fr 1.15fr;gap:96px;align-items:start}
+.form{margin-top:6px}
+.f{margin-bottom:30px}
+.f label{display:block;font-size:15px;font-variant-caps:all-small-caps;letter-spacing:.12em;font-weight:500;color:var(--mut);margin-bottom:4px}
+.f input,.f select{width:100%;font:400 18px 'DM Sans',sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line2);padding:10px 0 12px;border-radius:0;outline:none;transition:border-color .25s;-webkit-appearance:none;appearance:none}
+.f select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232b2926' stroke-width='1.2'/%3E%3C/svg%3E") right 2px center no-repeat}
+.f input:focus,.f select:focus{border-color:var(--sage-d)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.chk{display:flex;gap:12px;font-size:15px;color:var(--mut);margin:4px 0 36px;align-items:flex-start;font-weight:400}
+.chk input{margin-top:5px;accent-color:var(--sage-d);width:17px;height:17px;flex:none}
+.thanks{display:none;padding:28px 0;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.thanks h3{font-size:36px}.thanks p{color:var(--mut);margin-top:12px}
 .form.done form{display:none}.form.done .thanks{display:block}
-.err{color:#a8471a;font-size:14px;margin-top:6px;display:none}
-.f.bad .err{display:block}.f.bad input{border-color:#c25a22}
+.err{color:#9b3d12;font-size:14px;margin-top:6px;display:none;font-weight:400}
+.f.bad .err{display:block}.f.bad input{border-color:#b4501c}
+.steps{list-style:none;margin-top:48px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;padding:13px 0;border-top:1px solid var(--line2);font-size:17px;font-weight:400}
+.steps li:last-child{border-bottom:1px solid var(--line2)}
+.steps li::before{content:counter(s);color:var(--sage-d);font-weight:500;font-size:15px;padding-top:2px}
 
 /* footer */
-footer{background:var(--sand);padding:72px 0 110px;font-size:15px;color:var(--mut)}
-footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
-footer img{height:36px;width:auto;margin-bottom:16px}
-footer b{color:var(--ink);display:block;margin-bottom:8px}
-footer .bot{grid-column:1/-1;border-top:1px solid var(--line);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+footer{border-top:1px solid var(--line);padding:88px 0 120px;font-size:15px;color:var(--mut);font-weight:400}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:48px}
+footer img{height:32px;width:auto;margin-bottom:18px}
+footer b{color:var(--ink);display:block;margin-bottom:8px;font-weight:500}
+footer .bot{grid-column:1/-1;border-top:1px solid var(--line);padding-top:26px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
 
 /* mobile bar */
 .mbar{display:none}
 @media(max-width:760px){
-  .mbar{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:30;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
-  .mbar.on{opacity:1;pointer-events:auto}
-  .mbar .btn{flex:1;box-shadow:0 10px 26px -10px rgba(120,60,10,.55)}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);transform:translateY(100%);transition:transform .5s var(--ease)}
+  .mbar.on{transform:none}
+  .mbar .btn{flex:1}
 }
 
 /* dialogs */
-dialog{margin:auto;border:0;padding:0;width:min(720px,calc(100% - 28px));max-height:min(86vh,900px);border-radius:28px;color:var(--ink);background:var(--bg);box-shadow:0 30px 80px -20px rgba(80,40,10,.35);opacity:0;transition:opacity .35s var(--ease),overlay .35s allow-discrete,display .35s allow-discrete}
+dialog{margin:auto;border:1px solid var(--line2);padding:0;width:min(700px,calc(100% - 24px));max-height:min(88vh,920px);border-radius:4px;color:var(--ink);background:var(--paper);box-shadow:0 30px 70px -30px rgba(43,41,38,.45);opacity:0;transition:opacity .35s var(--ease),overlay .35s allow-discrete,display .35s allow-discrete}
 dialog[open]{opacity:1}
 @starting-style{dialog[open]{opacity:0}}
-dialog:focus,dialog:focus-visible,.dlg:focus,.dlg:focus-visible{outline:none}
-dialog::backdrop{background:rgba(60,40,25,.42);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
-dialog.wide{width:min(960px,calc(100% - 28px))}
-.dlg{padding:52px 52px 44px;overflow:auto;max-height:inherit}
-.dlg h3{font-size:clamp(28px,3.4vw,36px);padding-right:44px}
-.dlg .lead{font-size:17px;margin-top:12px}
-.dlg h4{font:800 18px Nunito,sans-serif;color:var(--teal);margin:34px 0 8px}
-.x{position:absolute;top:16px;right:16px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:24px;line-height:1;color:var(--ink);transition:background .2s;background:var(--sand)}
-.x:hover{background:var(--line)}
-.ol{counter-reset:n;list-style:none;background:var(--card);border-radius:18px;padding:4px 20px}
-.ol li{counter-increment:n;display:grid;grid-template-columns:40px 1fr;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
-.ol li:last-child{border-bottom:0}
-.ol li::before{content:counter(n);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--acc);color:var(--ink);font:800 13px Nunito,sans-serif;margin-top:1px}
-.ul{list-style:none;columns:2;column-gap:28px;background:var(--card);border-radius:18px;padding:6px 20px}
-.ul li{padding:10px 0 10px 18px;position:relative;break-inside:avoid;font-size:16px}
-.ul li::before{content:"";position:absolute;left:0;top:19px;width:7px;height:7px;border-radius:50%;background:var(--acc)}
-.tbl{margin-top:24px;background:var(--card);border-radius:20px;padding:4px 22px}
-.tbl .r{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
-.tbl .r:last-child{border-bottom:0}
-.tbl .r.h{font:700 14px 'Plus Jakarta Sans',sans-serif;color:var(--mut)}
-.tbl .r.h div:last-child{color:var(--teal)}
+dialog:focus,dialog:focus-visible,.dlg:focus{outline:none}
+dialog::backdrop{background:rgba(43,41,38,.5)}
+dialog.wide{width:min(980px,calc(100% - 24px))}
+.dlg{padding:60px 56px 48px;overflow:auto;max-height:inherit}
+.dlg .lbl{margin-bottom:22px}
+.dlg h3{font-size:clamp(30px,3.6vw,42px);padding-right:44px}
+.dlg .lead{font-size:17.5px;margin-top:16px}
+.dlg h4{font-size:15px;font-variant-caps:all-small-caps;letter-spacing:.14em;font-weight:500;color:var(--sage-d);margin:44px 0 6px}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;display:grid;place-items:center;font-size:26px;font-weight:300;line-height:1;color:var(--ink);border-radius:4px;transition:background .2s}
+.x:hover{background:var(--bg2)}
+.x:focus-visible{outline:1px solid var(--sage-d);outline-offset:2px}
+.ol{list-style:none;counter-reset:n}
+.ol li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;padding:13px 0;border-top:1px solid var(--line);font-size:16.5px;font-weight:400}
+.ol li:last-child{border-bottom:1px solid var(--line)}
+.ol li::before{content:counter(n);color:var(--sage-d);font-weight:500;font-size:15px;padding-top:1px}
+.ul{list-style:none;columns:2;column-gap:36px}
+.ul li{padding:11px 0;border-top:1px solid var(--line);break-inside:avoid;font-size:16px;font-weight:400}
+.tbl .r{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:14px 0;border-top:1px solid var(--line);font-size:16px}
+.tbl .r:last-child{border-bottom:1px solid var(--line)}
+.tbl .r.h{font-size:14.5px;font-variant-caps:all-small-caps;letter-spacing:.12em;font-weight:500}
+.tbl .r.h div:last-child{color:var(--sage-d)}
 .tbl .r div:first-child{color:var(--mut)}
-.tbl .r div:last-child{font-weight:600}
-.quote{font:800 22px/1.35 Nunito,sans-serif;color:var(--teal);margin-top:28px}
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
-.ba figure{margin:0;background:var(--card);border-radius:22px;padding:14px 14px 8px}
-.ba .im{aspect-ratio:286/217;overflow:hidden;border-radius:16px}
+.tbl .r div:last-child{font-weight:400}
+.quote{font-size:24px;line-height:1.4;font-weight:300;margin-top:36px;padding-left:20px;border-left:2px solid var(--sage)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px}
+.ba figure{margin:0}
+.ba .im{width:120px;height:120px;border-radius:4px;overflow:hidden}
 .ba img{width:100%;height:100%;object-fit:cover}
-.ba h5{font:800 17px Nunito,sans-serif;color:var(--mut);margin:16px 6px 0}
-.ba ul{list-style:none;margin:6px 6px 0}
-.ba li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
-.ba li:last-child{border-bottom:0}
-.ba li span{color:var(--mut)}
-.ba .on h5{color:var(--teal)}
-.ba .on{box-shadow:inset 0 0 0 2px var(--teal-s)}
-.save{margin-top:22px;padding:20px 24px;background:var(--teal-s);border-radius:18px;font-size:16.5px}
-.save b{color:var(--teal)}
-.mtabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:24px}
-.mtabs button{padding:9px 16px;font-size:15px;color:var(--mut);border-radius:999px;background:var(--sand);transition:background .2s}
-.mtabs button[aria-selected=true]{color:var(--ink);font-weight:700;background:var(--acc)}
-.map{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;margin-top:20px;align-items:start}
-.map img{width:100%;border-radius:18px;background:var(--sand)}
+.ba h5{font-size:15px;font-variant-caps:all-small-caps;letter-spacing:.14em;font-weight:500;color:var(--mut);margin:22px 0 4px}
+.ba .on h5{color:var(--sage-d)}
+.ba ul{list-style:none}
+.ba li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15.5px;font-weight:400}
+.ba li span{color:var(--mut);font-weight:300}
+.save{margin-top:36px;padding:22px 0;border-top:1px solid var(--sage);border-bottom:1px solid var(--sage);font-size:18px}
+.mtabs{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;border-bottom:1px solid var(--line)}
+.mtabs button{padding:0 0 12px;font-size:16px;color:var(--mut);font-weight:400;border-bottom:2px solid transparent;margin-bottom:-1px}
+.mtabs button[aria-selected=true]{color:var(--ink);border-color:var(--sage)}
+.map{display:grid;grid-template-columns:1.5fr 1fr;gap:36px;margin-top:28px;align-items:start}
+.map img{width:100%;border-radius:4px;border:1px solid var(--line);background:var(--bg2)}
 .map .ul{columns:1}
-.plan{background:#fff;border-radius:20px;padding:16px;display:grid;place-items:center;margin-top:22px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:4px;padding:18px;display:grid;place-items:center;margin-top:28px}
 .plan img{max-height:58vh;width:auto;max-width:100%}
+.zoom{overflow:auto;margin-top:24px;border:1px solid var(--line);border-radius:4px;-webkit-overflow-scrolling:touch;max-height:68vh}
+.zoom img{width:1400px;max-width:none;height:auto}
+@media(min-width:1100px){.zoom img{width:100%}}
+.zhint{font-size:14px;color:var(--mut);margin-top:14px;font-weight:400}
+@media(min-width:1100px){.zhint{display:none}}
 
 /* responsive */
 @media(max-width:900px){
-  section{padding:96px 0}
-  .hero{padding:108px 0 80px}
-  .hero .wrap,.split,.unit,.faq-wrap{grid-template-columns:1fr;gap:40px}
-  .hero .ph{align-items:stretch}
-  .hero figure{justify-self:stretch;max-width:none;aspect-ratio:4/3.4}
-  .hero figure img{object-position:50% 62%}
-  .split figure{max-width:none}
+  section{padding:128px 0}
+  .hero{padding:140px 0 96px;min-height:0}
+  .hero .top{grid-template-columns:1fr;gap:48px}
+  .split,.unit,.faq-wrap,.formwrap,.loc{grid-template-columns:1fr;gap:56px}
   .fgrid{grid-template-columns:repeat(4,1fr)}
 }
 @media(max-width:760px){
-  body{font-size:16.5px}
-  section{padding:80px 0}
-  .wrap{padding:0 20px}
-  .hero h1{font-size:40px}
-  .nums{padding:72px 0}
-  .nums .row{grid-template-columns:1fr;gap:12px}
-  .nums .row>div{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 24px}
-  .nums .row b{font-size:58px}
-  .nums .row span{margin-top:0;text-align:right;max-width:55%}
-  .who{padding:22px}
-  .trio{grid-template-columns:1fr;gap:34px;margin-top:44px}
-  .times{grid-template-columns:1fr;gap:12px;margin-top:40px}
-  .times li{grid-template-columns:78px 1fr;padding:18px 20px}
-  .times b{font-size:32px}
-  .times b small{font-size:13px;margin-left:3px}
-  .times span{font-size:17px}
-  .tabs{display:flex;width:100%}
-  .tabs button{flex:1;padding:11px 6px;font-size:15px}
-  .unit h3{font-size:30px}
-  .fgrid{grid-template-columns:repeat(3,1fr);gap:10px;margin-top:44px}
-  .fgrid div{padding:8%;border-radius:18px}
-  .faq details{padding:0 18px}
-  .faq summary{font-size:16.5px;padding:18px 0}
-  .faq details p{padding-right:0}
-  .form{padding:28px 22px;border-radius:24px}
+  body{font-size:17px}
+  section{padding:104px 0}
+  .wrap{padding:0 22px}
+  h2{font-size:40px;margin-top:22px}
+  .hero{padding:124px 0 84px}
+  .hero h1{font-size:46px;margin-top:26px}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;font-size:15.5px}
+  .facts span,.facts span:first-child{padding:10px 0;border-left:0;border-top:1px solid var(--line2)}
+  nav .cta{background:transparent;box-shadow:inset 0 0 0 1px var(--ink)}
+  .hero figure,.hero figure .im{width:168px}
+  .hero figure .im{height:168px}
+  .nums .rows{margin-top:52px}
+  .nums .r{grid-template-columns:1fr;gap:10px;padding:26px 0}
+  .nums .r b{font-size:72px}
+  .who ol{margin-top:48px}
+  .who li{grid-template-columns:46px 1fr;font-size:17.5px}
+  .trio{grid-template-columns:1fr;gap:44px;margin-top:60px}
+  .trio figure{display:grid;grid-template-columns:104px 1fr;gap:20px;align-items:center}
+  .trio .im{width:104px;height:104px}
+  .trio figcaption{margin-top:0;font-size:16px}
+  .trio figcaption b{font-size:18px}
+  .split .im{width:160px;height:160px}
+  .split{gap:40px}
+  .split figure{order:-1;margin:0}
+  .vs{margin-top:48px}
+  .vs .r{gap:16px;font-size:16px}
+  .loc{margin-top:56px;gap:44px}
+  .dest b{font-size:27px}
+  .dest span{font-size:16.5px}
+  .osm{margin-top:56px}
+  .osm .fr{height:300px}
+  .tabs{gap:0;justify-content:space-between}
+  .tabs button{font-size:16.5px}
+  .unit{margin-top:48px;gap:36px}
+  .unit .im{max-width:none}
+  .unit .area{font-size:60px}
+  .unit dl{grid-template-columns:120px 1fr}
+  .fgrid{grid-template-columns:repeat(3,1fr);margin-top:56px}
+  .fgrid div{padding:12%}
+  .faq summary{font-size:17px}
+  .faq details p{padding-right:0;font-size:16px}
   .two{grid-template-columns:1fr;gap:0}
-  footer .wrap{grid-template-columns:1fr;gap:28px}
-  .dlg{padding:56px 20px 28px}
+  footer .wrap{grid-template-columns:1fr;gap:30px}
+  .dlg{padding:60px 22px 32px}
+  .dlg h3{font-size:30px}
   .ul{columns:1}
-  .ba,.map{grid-template-columns:1fr}
-  .dlg h3{font-size:26px}
-  .ba .im{aspect-ratio:286/200}
-  .cmp{padding:4px 18px}
-  .cmp .r,.tbl .r{gap:14px;font-size:15.5px}
-  .tbl{padding:4px 16px}
+  .ba,.map{grid-template-columns:1fr;gap:36px}
+  .ba .im{width:96px;height:96px}
+  .tbl .r{gap:14px;font-size:15.5px}
+  .mtabs{gap:6px 20px;border-bottom:0}
+  .mtabs button{font-size:15.5px}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .rv{opacity:1}
+  .rv{opacity:1;transform:none}.rule{transform:none}
 }
-/* mobile-perf v1 */
 @media (max-width:760px),(pointer:coarse){
-  nav{background:var(--bg)}
-  dialog::backdrop{background:rgba(60,40,25,.55)}
   *,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
   html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 }
@@ -294,8 +340,8 @@ dialog.wide{width:min(960px,calc(100% - 28px))}
 <nav id="nav">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Seravia Bassura City"><img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-logo-n4tr5v.png" alt="Seravia Bassura City"></a>
-    <div class="links"><a href="#tentang">Keunggulan</a><a href="#cicilan">Cicilan</a><a href="#lokasi">Lokasi</a><a href="#unit">Tipe Unit</a><a href="#fasilitas">Fasilitas</a><a href="#faq">FAQ</a></div>
-    <a class="cta" href="#daftar">Hubungi Kami</a>
+    <div class="links"><a href="#angka">Cicilan</a><a href="#tentang">Keunggulan</a><a href="#lokasi">Lokasi</a><a href="#unit">Tipe Unit</a><a href="#fasilitas">Fasilitas</a><a href="#faq">FAQ</a></div>
+    <a class="cta" href="#daftar">Cek Kelayakan</a>
   </div>
 </nav>
 
@@ -304,161 +350,197 @@ dialog.wide{width:min(960px,calc(100% - 28px))}
 <!-- HERO -->
 <section class="hero">
   <div class="wrap">
-    <div>
-      <div class="tag rv"><img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-logo-bunga-lxdt8t.png" alt="" width="24" height="22">Seravia at Bassura City</div>
-      <h1 class="rv d1">Rumah pertamamu. <span class="nw">Di tengah kota.</span></h1>
-      <p class="lead rv d2">Apartemen subsidi FLPP di superblok Bassura City, Jakarta Timur. <b class="nw">DP mulai 1%*</b>, <b class="nw">cicilan mulai Rp1 jutaan*/bulan.</b></p>
-      <div class="chips rv d2"><span>Studio, 1BR &amp; 2BR</span><span>5 menit ke KRL</span><span>Unit terbatas</span></div>
-      <div class="actions rv d3">
-        <a class="btn" href="#daftar">Cek Kelayakan Gratis</a>
-        <a class="more" href="#unit">Lihat Tipe Unit</a>
+    <div class="top">
+      <div>
+        <div class="lbl rv">Seravia at Bassura City</div>
+        <h1 class="rv d1">Apartemen subsidi. <em class="nw">Di Jakarta Timur.</em></h1>
+        <p class="lead rv d2">Program FLPP, subsidi KPR dari pemerintah. Untuk rumah pertamamu.</p>
+        <div class="facts rv d2"><span>DP 1%*</span><span>Bunga tetap 6%*</span><span>Tenor 30 th*</span><span>Mulai Rp1 jutaan*/bln</span></div>
       </div>
-      <p class="note rv d3">*S&amp;K berlaku.</p>
+      <figure class="rv d2"><div class="im"><img src="assets/crops/towers-portrait.jpg" alt="Tower apartemen di kawasan Bassura City dari udara"></div><figcaption>Bassura City, Jatinegara</figcaption></figure>
     </div>
-    <div class="ph">
-      <figure class="rv" id="heroFig"><img src="assets/crops/towers-portrait.jpg" alt="Tower apartemen di kawasan Bassura City, Jakarta Timur"></figure>
-      <figcaption>Bassura City, Jatinegara, Jakarta Timur</figcaption>
+    <div class="acts rv d3">
+      <a class="btn" href="#daftar">Cek Kelayakan Gratis</a>
+      <a class="ln" href="#unit">Lihat Tipe Unit</a>
     </div>
+    <p class="note rv d3">*S&amp;K berlaku. Unit terbatas.</p>
   </div>
 </section>
 
-<!-- NUMBERS -->
-<section class="nums alt">
+<!-- ANGKA -->
+<section id="angka" class="nums tone">
   <div class="wrap">
-    <div class="row">
-      <div class="rv"><b>1%<sup>*</sup></b><span>DP mulai</span></div>
-      <div class="rv d1"><b>6%<sup>*</sup></b><span>Bunga tetap sampai lunas</span></div>
-      <div class="rv d2"><b>30<small>th</small><sup>*</sup></b><span>Tenor (lama cicilan) hingga</span></div>
+    <div class="lbl rv">Skema FLPP <i>· angka</i></div>
+    <h2 class="rv d1">Cicilan tetap. Sampai lunas.</h2>
+    <p class="lead rv d2">Sewa bisa naik tiap tahun. Cicilan ini tidak.</p>
+    <div class="rows">
+      <div class="r rv"><b><span data-n="1">1</span>%<sup>*</sup></b><p>DP mulai<span>Uang muka di awal.</span></p></div>
+      <div class="r rv"><b><span data-n="6">6</span>%<sup>*</sup></b><p>Bunga tetap<span>Sepanjang masa kredit.</span></p></div>
+      <div class="r rv"><b><span data-n="30">30</span><small>th</small><sup>*</sup></b><p>Tenor hingga<span>Tenor = lama cicilan.</span></p></div>
+      <div class="r rv"><b><span data-n="100">100</span>%<sup>*</sup></b><p>Bebas PPN<span>Juga bebas BPHTB (pajak beli properti).</span></p></div>
     </div>
-    <div class="who rv">
-      <p><b>Siapa yang bisa beli?</b> WNI usia 21+ atau sudah menikah, belum punya rumah, dan belum pernah dapat subsidi rumah. Karyawan atau wirausaha, dua-duanya boleh.</p>
-      <button class="more" data-open="dSyarat">Lihat syarat lengkap</button>
+    <div class="acts rv">
+      <button class="ln" data-open="dSewa">Sewa vs beli</button>
+      <button class="ln" data-open="dSyarat">Syarat &amp; berkas</button>
     </div>
-    <p class="note rv">FLPP = program subsidi KPR dari pemerintah. Bebas PPN 100% &amp; BPHTB (pajak beli properti)*. *S&amp;K berlaku.</p>
+    <p class="note">*S&amp;K berlaku. Cicilan mulai Rp1 jutaan*/bulan. Biaya lain (IPL, utilitas, administrasi) dapat berlaku.</p>
   </div>
 </section>
 
-<!-- TENTANG -->
-<section id="tentang">
+<!-- SIAPA -->
+<section class="who">
   <div class="wrap">
-    <div class="eyebrow rv">Keunggulan</div>
+    <div class="lbl rv">Untuk siapa</div>
+    <h2 class="rv d1">Belum punya rumah? Ini untukmu.</h2>
+    <ol>
+      <li class="rv">WNI, usia 21+ atau sudah menikah.</li>
+      <li class="rv">Belum punya rumah.</li>
+      <li class="rv">Belum pernah dapat subsidi rumah.</li>
+      <li class="rv">Penghasilan sesuai batas FLPP. Karyawan atau wirausaha.</li>
+    </ol>
+    <div class="acts rv"><button class="ln" data-open="dSyarat">Syarat lengkap &amp; 10 berkas</button></div>
+  </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section id="tentang" class="tone">
+  <div class="wrap">
+    <div class="lbl rv">Keunggulan</div>
     <h2 class="rv d1">Kenapa Seravia?</h2>
-    <p class="lead rv d2">Dibangun Synthesis Development, berdiri sejak 1992. Mal, tempat makan, dan kebutuhan harian ada di satu kawasan.</p>
-    <div class="actions rv d3"><button class="more" data-open="dTentang">Lihat 6 keunggulan</button></div>
+    <p class="lead rv d2">Satu kawasan. Mal di sebelah. Developer sejak 1992.</p>
     <div class="trio">
-      <figure class="rv"><div class="im"><img src="assets/crops/why-1.jpg" alt="Contoh interior kamar tidur" loading="lazy"></div><figcaption><b>Hunian pertama</b>Untuk kamu yang siap berhenti ngekos.</figcaption></figure>
-      <figure class="rv d1"><div class="im"><img src="assets/crops/why-2.jpg" alt="Lokasi kawasan Bassura City dari udara" loading="lazy"></div><figcaption><b>Di superblok Bassura City</b>Jl. Jend. Basuki Rachmat No. 1A, Jakarta Timur.</figcaption></figure>
-      <figure class="rv d2"><div class="im"><img src="assets/crops/why-3.jpg" alt="Gedung Mall@Bassura" loading="lazy"></div><figcaption><b>Langsung ke Mall@Bassura</b>Belanja dan hiburan dalam satu kawasan.</figcaption></figure>
+      <figure class="rv"><div class="im"><img src="assets/crops/why-1.jpg" alt="Contoh interior kamar tidur" loading="lazy"></div><figcaption><b>Hunian pertama</b>Berhenti ngekos, mulai nyicil.</figcaption></figure>
+      <figure class="rv d1"><div class="im"><img src="assets/crops/why-2.jpg" alt="Kawasan Bassura City dari udara" loading="lazy"></div><figcaption><b>Superblok Bassura City</b>Jl. Jend. Basuki Rachmat No. 1A.</figcaption></figure>
+      <figure class="rv d2"><div class="im"><img src="assets/crops/why-3.jpg" alt="Gedung Mall@Bassura" loading="lazy"></div><figcaption><b>Mall@Bassura</b>Selangkah dari rumah.</figcaption></figure>
     </div>
+    <div class="acts rv"><button class="ln" data-open="dTentang">6 kesempatan langka</button></div>
   </div>
 </section>
 
 <!-- CICILAN -->
-<section id="cicilan" class="alt">
+<section id="cicilan">
   <div class="wrap split">
     <div>
-      <div class="eyebrow rv">Skema FLPP</div>
-      <h2 class="sm rv d1">Cicilan pasti, <span class="nw">bunga tetap 6%*</span></h2>
-      <p class="lead rv d2">Mulai Rp1 jutaan*/bulan, dan angkanya tetap sampai lunas. Nggak perlu deg-degan sewa naik tiap tahun.</p>
-      <div class="cmp rv d2">
+      <div class="lbl rv">Sewa vs beli</div>
+      <h2 class="rv d1">Sama-sama bayar. Yang ini jadi milikmu.</h2>
+      <div class="vs rv d2">
         <div class="r h"><div>Sewa / kos</div><div>Seravia</div></div>
-        <div class="r"><div>Bayar, tapi bukan milik</div><div>Tiap cicilan menuju milik sendiri</div></div>
-        <div class="r"><div>Sewa bisa naik tiap tahun</div><div>Cicilan pasti hingga lunas*</div></div>
-        <div class="r"><div>Siap pindah saat kontrak habis</div><div>Hunian jangka panjang</div></div>
+        <div class="r"><div>Bayar, bukan milik</div><div>Tiap cicilan menuju milik</div></div>
+        <div class="r"><div>Sewa bisa naik</div><div>Cicilan pasti*</div></div>
+        <div class="r"><div>Pindah saat kontrak habis</div><div>Hunian jangka panjang</div></div>
       </div>
-      <div class="actions rv d3">
-        <a class="btn" href="#daftar">Minta Simulasi KPR</a>
-        <button class="more" data-open="dSewa">Sewa vs beli</button>
-        <button class="more" data-open="dSyarat">Syarat &amp; berkas</button>
+      <div class="acts rv d3">
+        <a class="btn" href="#daftar">Cek Kelayakan Gratis</a>
+        <button class="ln" data-open="dSewa">Lihat 6 perbandingan</button>
       </div>
-      <p class="note">*S&amp;K berlaku. Biaya lain (IPL, utilitas, administrasi) dapat berlaku.</p>
+      <p class="note">*S&amp;K berlaku.</p>
     </div>
-    <figure class="rv d1"><img src="assets/crops/couple.jpg" alt="Pasangan muda tersenyum menunjukkan status cicilan lunas" loading="lazy"></figure>
+    <figure class="rv d1"><div class="im"><img src="assets/crops/couple.jpg" alt="Pasangan muda tersenyum menunjukkan cicilan lunas" loading="lazy"></div><figcaption>Cicilan pasti sampai lunas*</figcaption></figure>
   </div>
 </section>
 
 <!-- LOKASI -->
-<section id="lokasi">
+<section id="lokasi" class="tone">
   <div class="wrap">
-    <div class="eyebrow rv">Lokasi</div>
-    <h2 class="rv d1">5 menit ke KRL &amp; tol</h2>
-    <p class="lead rv d2">Berangkat kerja lebih santai. Sejalur Kasablanka–Tebet dan dilalui Transjakarta.</p>
-    <ul class="times">
-      <li class="rv"><b>5<small>mnt</small></b><span>KRL Tebet &amp; Jatinegara</span><em>Stasiun terdekat</em></li>
-      <li class="rv"><b>5<small>mnt</small></b><span>Tol Becakayu &amp; Tol Dalam Kota</span><em>Tol JORR ±7 mnt</em></li>
-      <li class="rv"><b>7<small>mnt</small></b><span>Bandara Halim Perdanakusuma</span><em>Soekarno-Hatta ±45 mnt</em></li>
-      <li class="rv"><b>10<small>mnt</small></b><span>LRT Cawang &amp; Whoosh Halim</span><em>Kereta cepat ke Bandung</em></li>
-    </ul>
-    <p class="note">Perkiraan waktu tempuh.</p>
-    <div class="actions rv"><button class="more" data-open="dKomuter">Hemat ±60 jam/bulan</button><button class="more" data-open="dPeta">Lihat peta sekitar</button></div>
+    <div class="lbl rv">Lokasi</div>
+    <h2 class="rv d1">5 menit ke KRL.</h2>
+    <p class="lead rv d2">Jatinegara, Jakarta Timur. Dilalui Transjakarta.</p>
+    <div class="loc">
+      <figure class="mapfig rv">
+        <button data-open="dZoom" aria-label="Perbesar peta transportasi"><img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-peta-transportasi-jx44wx.jpg" alt="Peta transportasi sekitar Seravia Bassura City: stasiun KRL, LRT, MRT, tol, dan Bandara Halim" width="1920" height="1620" loading="lazy"></button>
+        <figcaption><span>Peta transportasi resmi</span><span>Ketuk untuk perbesar</span></figcaption>
+      </figure>
+      <ul class="dest rv d1">
+        <li><b>5<small>mnt</small></b><span>KRL Tebet &amp; Jatinegara</span></li>
+        <li><b>5<small>mnt</small></b><span>Tol Becakayu &amp; Dalam Kota</span></li>
+        <li><b>7<small>mnt</small></b><span>Tol JORR</span></li>
+        <li><b>7<small>mnt</small></b><span>Bandara Halim</span></li>
+        <li><b>10<small>mnt</small></b><span>LRT Cawang &amp; Whoosh Halim<em>Kereta cepat ke Bandung</em></span></li>
+        <li><b>45<small>mnt</small></b><span>Bandara Soekarno-Hatta</span></li>
+        <li class="k"><b>Sejalur</b><span>Kasablanka–Tebet<em>Ke Kuningan City, Rasuna Said, Sudirman</em></span></li>
+      </ul>
+    </div>
+    <div class="osm rv">
+      <div class="fr"><iframe title="Peta lokasi Seravia Bassura City" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=106.845%2C-6.245%2C106.915%2C-6.200&amp;layer=mapnik&amp;marker=-6.2233%2C106.8806"></iframe></div>
+      <div class="bar"><span>Perkiraan waktu tempuh. Peta © OpenStreetMap.</span><a class="ln" href="https://www.google.com/maps/search/?api=1&amp;query=-6.2233,106.8806" target="_blank" rel="noopener">Buka di Google Maps</a></div>
+    </div>
+    <div class="acts rv">
+      <button class="ln" data-open="dKomuter">Hemat ±60 jam/bulan</button>
+      <button class="ln" data-open="dPeta">Sekolah, RS &amp; mal sekitar</button>
+    </div>
   </div>
 </section>
 
 <!-- UNIT -->
-<section id="unit" class="alt">
+<section id="unit">
   <div class="wrap">
-    <div class="eyebrow rv">Tipe Unit</div>
-    <h2 class="rv d1"><span class="nw">Studio, 1BR &amp; 2BR.</span> <span class="nw">Mulai 21 m².</span></h2>
+    <div class="lbl rv">Tipe Unit</div>
+    <h2 class="rv d1">Tiga tipe. Mulai 21 m².</h2>
     <div class="tabs rv d2" role="tablist" id="utabs">
       <button role="tab" aria-selected="true" data-u="0">Studio</button>
       <button role="tab" aria-selected="false" data-u="1">1 Bedroom</button>
       <button role="tab" aria-selected="false" data-u="2">2 Bedroom</button>
     </div>
     <div class="unit rv" id="unitBox">
-      <figure><img id="uImg" src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-tipe-studio-interior-skmirl.jpg" alt="Contoh interior tipe Studio"></figure>
+      <div class="im"><img id="uImg" src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-tipe-studio-interior-skmirl.jpg" alt="Contoh interior tipe Studio"></div>
       <div id="uTxt">
+        <div class="area" id="uArea">21–22<small>m² SGA</small></div>
         <h3 id="uName">Studio</h3>
-        <div class="area" id="uArea">21–22 m²<small>SGA</small></div>
-        <p id="uDesc">Pilihan paling ringkas untuk memulai hunian pertamamu.</p>
+        <p id="uDesc">Paling ringkas. Untuk memulai.</p>
         <dl><dt>Kamar tidur</dt><dd id="uKt">Tanpa kamar terpisah</dd><dt>Cocok untuk</dt><dd id="uFit">Pekerja lajang</dd></dl>
-        <div class="actions"><button class="more" data-open="dDenah">Lihat denah</button><a class="btn" href="#daftar">Tanya ketersediaan</a></div>
+        <div class="acts"><button class="ln" data-open="dDenah">Lihat denah</button><a class="ln" href="#daftar">Tanya ketersediaan</a></div>
       </div>
     </div>
-    <p class="note">Gambar interior adalah ilustrasi. SGA = semi gross area.</p>
+    <p class="note">SGA = semi gross area, luas semi kotor. Interior adalah ilustrasi.</p>
   </div>
 </section>
 
 <!-- FASILITAS -->
-<section id="fasilitas">
+<section id="fasilitas" class="tone">
   <div class="wrap">
-    <div class="eyebrow rv">Fasilitas</div>
-    <h2 class="rv d1">Fasilitas di kawasan</h2>
-    <p class="lead rv d2">Kolam renang, taman bermain, sampai supermarket. Plus CCTV, parkir basement, dan keamanan 24 jam.</p>
+    <div class="lbl rv">Fasilitas Kawasan</div>
+    <h2 class="rv d1">Semua di dalam kawasan.</h2>
     <div class="fgrid rv" id="fgrid"></div>
+    <p class="plain rv">Juga ada CCTV, parkir basement, dan keamanan 24 jam.</p>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" class="alt">
+<section id="faq">
   <div class="wrap faq-wrap">
     <div>
-      <div class="eyebrow rv">FAQ</div>
-      <h2 class="rv d1">Pertanyaan Seputar Seravia</h2>
-      <p class="lead rv d2">Belum terjawab? Tanya langsung ke tim kami, gratis.</p>
-      <div class="actions rv d3"><a class="more" href="#daftar">Chat Marketing</a></div>
+      <div class="lbl rv">FAQ</div>
+      <h2 class="rv d1" style="font-size:clamp(36px,4vw,50px)">Pertanyaan Seputar Seravia</h2>
+      <p class="lead rv d2">Belum terjawab? Tanya tim kami. Gratis.</p>
+      <div class="acts rv d3"><a class="ln" href="#daftar">Chat Marketing</a></div>
     </div>
     <div class="faq" id="faqList"></div>
   </div>
 </section>
 
 <!-- FORM -->
-<section id="daftar">
-  <div class="wrap center">
-    <div class="eyebrow rv">Hubungi Kami</div>
-    <h2 class="rv d1">Cek Kelayakan Gratis</h2>
-    <p class="lead rv d2">Isi data singkat, lalu tim kami chat kamu via WhatsApp untuk simulasi KPR dan info harga.</p>
-    <div class="form rv d3" id="formBox">
+<section id="daftar" class="tone">
+  <div class="wrap formwrap">
+    <div>
+      <div class="lbl rv">Hubungi Kami</div>
+      <h2 class="rv d1">Cek kelayakan. Gratis.</h2>
+      <p class="lead rv d2">Isi nama dan nomor WhatsApp. Tim kami yang chat kamu, lengkap dengan simulasi KPR.</p>
+      <ol class="steps rv d3">
+        <li>Isi formulir</li><li>Konsultasi &amp; cek kelayakan</li><li>Pilih unit</li><li>Ajukan KPR subsidi ke bank</li>
+      </ol>
+    </div>
+    <div class="form rv d2" id="formBox">
       <form id="frm" novalidate>
         <div class="f" id="fNama"><label for="nama">Nama lengkap</label><input id="nama" autocomplete="name" required><div class="err">Mohon isi nama lengkap.</div></div>
         <div class="f" id="fWa"><label for="wa">Nomor WhatsApp</label><input id="wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" required><div class="err">Mohon isi nomor WhatsApp yang valid.</div></div>
         <div class="two">
           <div class="f"><label for="dom">Domisili</label><input id="dom" placeholder="Kota / kecamatan"></div>
-          <div class="f"><label for="tipe">Tipe yang diminati</label><select id="tipe"><option>Belum tahu</option><option>Studio</option><option>1 Bedroom</option><option>2 Bedroom</option></select></div>
+          <div class="f"><label for="tuj">Tujuan membeli</label><select id="tuj"><option>Hunian pertama</option><option>Bersama pasangan / keluarga</option><option>Lebih dekat ke kantor</option><option>Berhenti sewa / ngekos</option><option>Lainnya</option></select></div>
         </div>
-        <label class="chk"><input type="checkbox" id="ok" checked> Saya setuju dihubungi tim Seravia untuk informasi dan penawaran terkait.</label>
+        <label class="chk"><input type="checkbox" id="ok" checked> Saya setuju dihubungi tim Seravia untuk informasi terkait.</label>
         <button class="btn" type="submit">Kirim &amp; Cek Kelayakan</button>
       </form>
-      <div class="thanks" role="status"><img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-logo-bunga-lxdt8t.png" alt=""><h3>Terima kasih!</h3><p>Data kamu sudah masuk. Tim Seravia akan chat kamu lewat WhatsApp.</p></div>
+      <div class="thanks" role="status"><h3>Terima kasih.</h3><p>Data kamu sudah masuk. Tim Seravia akan chat lewat WhatsApp.</p></div>
     </div>
   </div>
 </section>
@@ -470,7 +552,7 @@ dialog.wide{width:min(960px,calc(100% - 28px))}
     <div><img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-logo-n4tr5v.png" alt="Seravia Bassura City"><p>Grow In Trust, Build With Passion.</p></div>
     <div><b>Synthesis Development</b>Synthesis Square Tower 2 Lt. 8<br>Jl. Gatot Subroto Kav. 64 No. 177A<br>Jakarta Selatan</div>
     <div><b>Kontak</b>+62 21 8317755<br>info@synthesis-development.id</div>
-    <div class="bot"><span>© Synthesis Development</span><span>*Syarat &amp; ketentuan berlaku. Informasi dapat berubah sewaktu-waktu.</span></div>
+    <div class="bot"><span>© Synthesis Development</span><span>*Syarat &amp; ketentuan berlaku. Informasi dapat berubah.</span></div>
   </div>
 </footer>
 
@@ -479,47 +561,50 @@ dialog.wide{width:min(960px,calc(100% - 28px))}
 <!-- DIALOGS -->
 <dialog id="dTentang"><div class="dlg">
   <button class="x" aria-label="Tutup">×</button>
-  <h3>6 Keunggulan Seravia</h3>
-  <p class="lead">Apartemen FLPP oleh Synthesis Development (berdiri sejak 1992) di superblok Bassura City, Jatinegara, Jakarta Timur. Didukung Program 3 Juta Rumah.</p>
-  <h4>Keunggulan</h4>
+  <div class="lbl">Keunggulan</div>
+  <h3>6 Kesempatan Langka</h3>
+  <p class="lead">Apartemen FLPP oleh Synthesis Development, berdiri sejak 1992. Didukung Program 3 Juta Rumah.</p>
+  <h4>Enam alasan</h4>
   <ol class="ol">
-    <li>Berada di kawasan superblok</li>
+    <li>Di kawasan superblok</li>
     <li>Didukung program pemerintah</li>
     <li>Jumlah unit terbatas</li>
     <li>Cicilan pasti sampai lunas, mulai Rp1 jutaan*</li>
-    <li>DP 1%*, bunga tetap 6%*, tenor 30 tahun*</li>
-    <li>Bebas BPHTB (pajak beli properti) &amp; PPN 100%*</li>
+    <li>DP 1%*, bunga 6%*, tenor 30 tahun*</li>
+    <li>Bebas BPHTB &amp; PPN 100%*</li>
   </ol>
-  <h4>Semua dalam satu kawasan</h4>
-  <p style="color:var(--mut)">Tinggal di luar kawasan berarti harus pindah tempat untuk belanja, cari makan, nonton, dan aktivitas harian. Di Seravia, shopping, kuliner, hiburan, dan kebutuhan sehari-hari ada di satu kawasan.</p>
+  <h4>Satu kawasan</h4>
+  <p style="color:var(--mut)">Di luar kawasan, belanja, makan, dan nonton berarti pindah tempat. Di Seravia, semuanya di satu kawasan.</p>
   <p class="note">*S&amp;K berlaku.</p>
 </div></dialog>
 
 <dialog id="dSewa"><div class="dlg">
   <button class="x" aria-label="Tutup">×</button>
-  <h3>Sewa vs Beli di Seravia</h3>
-  <div class="tbl">
+  <div class="lbl">Sewa vs beli</div>
+  <h3>Enam perbedaan</h3>
+  <div class="tbl" style="margin-top:32px">
     <div class="r h"><div>Sewa / kos</div><div>Seravia</div></div>
-    <div class="r"><div>Tiap bulan bayar, tapi belum jadi milik sendiri</div><div>Tiap cicilan menuju milik sendiri</div></div>
-    <div class="r"><div>Harus siap pindah saat kontrak habis</div><div>Hunian jangka panjang</div></div>
-    <div class="r"><div>Renovasi harus izin pemilik</div><div>Leluasa menata hunian</div></div>
-    <div class="r"><div>Harga sewa bisa naik tiap tahun</div><div>Cicilan pasti hingga lunas*</div></div>
-    <div class="r"><div>Lebih fleksibel</div><div>Kurang fleksibel, tapi nilai aset berpotensi naik</div></div>
-    <div class="r"><div>Cocok untuk fase sementara</div><div>Membangun hidup yang stabil di Jakarta</div></div>
+    <div class="r"><div>Bayar tiap bulan, bukan milik sendiri</div><div>Tiap cicilan menuju milik sendiri</div></div>
+    <div class="r"><div>Siap pindah saat kontrak habis</div><div>Hunian jangka panjang</div></div>
+    <div class="r"><div>Renovasi harus izin pemilik</div><div>Leluasa menata</div></div>
+    <div class="r"><div>Sewa bisa naik tiap tahun</div><div>Cicilan pasti hingga lunas*</div></div>
+    <div class="r"><div>Lebih fleksibel</div><div>Kurang fleksibel, aset berpotensi naik</div></div>
+    <div class="r"><div>Untuk fase sementara</div><div>Hidup stabil di Jakarta</div></div>
   </div>
-  <p class="quote">Sama-sama bayar tiap bulan, tapi yang ini jadi milikmu.</p>
+  <p class="quote">Bayarnya sama-sama tiap bulan. Bedanya, yang satu jadi milikmu.</p>
   <h4>Skema FLPP</h4>
-  <ul class="ul" style="margin-top:8px">
-    <li>DP mulai 1%*</li><li>Bunga tetap 6%* sepanjang masa kredit</li><li>Tenor hingga 30 tahun*</li><li>Cicilan mulai Rp1 jutaan*/bulan</li><li>Bebas PPN 100% &amp; BPHTB*</li><li>Harga &amp; simulasi: gratis via formulir</li>
+  <ul class="ul">
+    <li>DP mulai 1%*</li><li>Bunga tetap 6%*</li><li>Tenor hingga 30 tahun*</li><li>Mulai Rp1 jutaan*/bulan</li><li>Bebas PPN 100% &amp; BPHTB*</li><li>Simulasi gratis via formulir</li>
   </ul>
   <p class="note">*S&amp;K berlaku. Biaya lain seperti IPL, utilitas, dan administrasi dapat berlaku.</p>
 </div></dialog>
 
 <dialog id="dSyarat"><div class="dlg">
   <button class="x" aria-label="Tutup">×</button>
-  <h3>Syarat, Berkas &amp; Langkah</h3>
-  <p class="lead">Karyawan maupun wirausaha bisa mengajukan. Belum menikah juga boleh, asal usia minimal 21 tahun.</p>
-  <h4>Syarat FLPP</h4>
+  <div class="lbl">Syarat FLPP</div>
+  <h3>Syarat, berkas, langkah</h3>
+  <p class="lead">Karyawan dan wirausaha boleh. Belum menikah juga boleh, asal 21+.</p>
+  <h4>6 syarat</h4>
   <ol class="ol">
     <li>Warga Negara Indonesia (WNI)</li>
     <li>Usia minimal 21 tahun atau sudah menikah</li>
@@ -528,11 +613,11 @@ dialog.wide{width:min(960px,calc(100% - 28px))}
     <li>Penghasilan tetap atau tidak tetap sesuai batas FLPP</li>
     <li>Lolos analisis kredit bank penyalur</li>
   </ol>
-  <h4>10 Berkas</h4>
+  <h4>10 berkas</h4>
   <ul class="ul">
-    <li>KTP pemohon &amp; pasangan</li><li>Kartu Keluarga</li><li>Akta nikah / dokumen status</li><li>NPWP / SPT</li><li>Slip gaji / surat keterangan penghasilan</li><li>Surat keterangan kerja</li><li>Rekening koran / buku tabungan (jika diminta)</li><li>Surat pernyataan belum punya rumah</li><li>Surat pernyataan belum pernah terima subsidi</li><li>Surat pemesanan unit dari pengembang</li>
+    <li>KTP pemohon &amp; pasangan</li><li>Kartu Keluarga</li><li>Akta nikah / dokumen status</li><li>NPWP / SPT</li><li>Slip gaji / keterangan penghasilan</li><li>Surat keterangan kerja</li><li>Rekening koran (jika diminta)</li><li>Pernyataan belum punya rumah</li><li>Pernyataan belum pernah terima subsidi</li><li>Surat pemesanan unit dari pengembang</li>
   </ul>
-  <h4>4 Langkah</h4>
+  <h4>4 langkah</h4>
   <ol class="ol">
     <li>Isi formulir minat</li><li>Konsultasi &amp; cek kelayakan gratis</li><li>Pilih unit</li><li>Pengajuan KPA subsidi ke bank penyalur</li>
   </ol>
@@ -540,33 +625,44 @@ dialog.wide{width:min(960px,calc(100% - 28px))}
 
 <dialog id="dKomuter" class="wide"><div class="dlg">
   <button class="x" aria-label="Tutup">×</button>
-  <h3>Hemat ±60 Jam per Bulan</h3>
-  <p class="lead">Ilustrasi perjalanan kerja harian: tinggal jauh vs tinggal di Seravia.</p>
+  <div class="lbl">Perjalanan kerja</div>
+  <h3>Hemat ±60 jam per bulan</h3>
+  <p class="lead">Ilustrasi. Tinggal jauh vs tinggal di Seravia.</p>
   <div class="ba">
     <figure><div class="im"><img src="assets/crops/before.jpg" alt="Pasangan berangkat kerja naik motor" loading="lazy"></div>
       <h5>Tinggal jauh</h5>
-      <ul><li><span>Berangkat → tiba di rumah</span>05:30 → 19:45</li><li><span>Jarak sekali jalan</span>±28 km</li><li><span>Di jalan per hari</span>±3,5 jam</li><li><span>Di jalan per bulan</span>±70 jam</li><li><span>Bensin + tol + parkir</span>±Rp2,8 jt/bln</li></ul>
+      <ul><li><span>Berangkat → tiba</span>05:30 → 19:45</li><li><span>Sekali jalan</span>±28 km</li><li><span>Di jalan / hari</span>±3,5 jam</li><li><span>Di jalan / bulan</span>±70 jam</li><li><span>Bensin, tol, parkir</span>±Rp2,8 jt/bln</li></ul>
     </figure>
     <figure class="on"><div class="im"><img src="assets/crops/after.jpg" alt="Pasangan makan malam bersama di rumah" loading="lazy"></div>
       <h5>Tinggal di Seravia</h5>
-      <ul><li><span>Berangkat → tiba di rumah</span>07:30 → 17:45</li><li><span>Jarak sekali jalan</span>±4 km</li><li><span>Di jalan per hari</span>±30 mnt</li><li><span>Di jalan per bulan</span>±10 jam</li><li><span>Bensin + tol + parkir</span>±Rp0,6 jt/bln</li></ul>
+      <ul><li><span>Berangkat → tiba</span>07:30 → 17:45</li><li><span>Sekali jalan</span>±4 km</li><li><span>Di jalan / hari</span>±30 mnt</li><li><span>Di jalan / bulan</span>±10 jam</li><li><span>Bensin, tol, parkir</span>±Rp0,6 jt/bln</li></ul>
     </figure>
   </div>
-  <p class="save">Hemat <b>±60 jam/bulan</b> (setara 2,5 hari penuh) dan <b>±Rp2,2 jt/bulan</b>.</p>
-  <p class="note">Angka perkiraan, untuk ilustrasi.</p>
+  <p class="save">Hemat <b>±60 jam/bulan</b>, setara 2,5 hari. Dan <b>±Rp2,2 jt/bulan</b>.</p>
+  <p class="note">Angka perkiraan.</p>
 </div></dialog>
 
 <dialog id="dPeta" class="wide"><div class="dlg">
   <button class="x" aria-label="Tutup">×</button>
-  <h3>Lokasi Sekitar Seravia</h3>
+  <div class="lbl">Sekitar Seravia</div>
+  <h3>Sekolah, RS, mal</h3>
   <p class="lead">Akses mudah ke Kota Kasablanka, Kuningan City, Rasuna Said, dan Sudirman.</p>
   <div class="mtabs" id="mtabs" role="tablist"></div>
   <div class="map"><img id="mImg" alt="Peta sekitar Seravia" loading="lazy"><ul class="ul" id="mList"></ul></div>
 </div></dialog>
 
+<dialog id="dZoom" class="wide"><div class="dlg">
+  <button class="x" aria-label="Tutup">×</button>
+  <div class="lbl">Lokasi</div>
+  <h3>Peta transportasi</h3>
+  <p class="zhint">Geser untuk melihat seluruh peta.</p>
+  <div class="zoom"><img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-peta-transportasi-jx44wx.jpg" alt="Peta transportasi sekitar Seravia Bassura City, ukuran besar" width="1920" height="1620" loading="lazy"></div>
+</div></dialog>
+
 <dialog id="dDenah"><div class="dlg">
   <button class="x" aria-label="Tutup">×</button>
-  <h3 id="dnName">Denah Studio</h3>
+  <div class="lbl">Denah</div>
+  <h3 id="dnName">Studio</h3>
   <p class="lead" id="dnArea">SGA 21–22 m²</p>
   <div class="plan"><img id="dnImg" alt="Denah unit"></div>
   <p class="note">Denah ilustrasi, dapat berubah.</p>
@@ -584,13 +680,16 @@ new IntersectionObserver(es=>{formNear=es[0].isIntersecting||es[0].boundingClien
 const upd=()=>{tick=false;const y=scrollY;nav.classList.toggle('scr',y>10);mbar.classList.toggle('on',y>innerHeight*.7&&!formNear)};
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
 
-/* reveal + count */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-$$('.rv').forEach(el=>io.observe(el));
-
+/* reveal + count-up */
+function count(el){const n=+el.dataset.n;if(reduce||n<2){el.textContent=n;return}
+  const t0=performance.now(),dur=1100;
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e);if(p<1)requestAnimationFrame(step)};
+  el.textContent='0';requestAnimationFrame(step)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+$$('.rv,.rule').forEach(el=>io.observe(el));
 
 /* dialogs */
-$$('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById(b.dataset.open);d.showModal();d.querySelector('.dlg').scrollTop=0}));
+$$('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById(b.dataset.open);d.showModal();d.querySelector('.dlg').scrollTop=0;const z=d.querySelector('.zoom');if(z){z.scrollLeft=(z.scrollWidth-z.clientWidth)*.5;z.scrollTop=(z.scrollHeight-z.clientHeight)*.3}}));
 $$('dialog').forEach(d=>{
   d.addEventListener('click',e=>{if(e.target===d)d.close()});
   d.querySelector('.x').addEventListener('click',()=>d.close());
@@ -598,47 +697,47 @@ $$('dialog').forEach(d=>{
 
 /* units */
 const units=[
- {n:'Studio',a:'21–22',kt:'Tanpa kamar terpisah',fit:'Pekerja lajang',img:'seravia-tipe-studio-interior-skmirl.jpg',den:'seravia-tipe-studio-denah-baru-ic2mil.png',d:'Pilihan paling ringkas untuk memulai hunian pertamamu.'},
- {n:'1 Bedroom',a:'26–30',kt:'1 kamar tidur',fit:'Pasangan muda',img:'seravia-tipe-1br-interior-8jkte3.jpg',den:'seravia-tipe-1br-denah-baru-gdqh5d.png',d:'Ruang lebih lapang dibanding Studio, dengan kamar tidur terpisah.'},
- {n:'2 Bedroom',a:'32–39',kt:'2 kamar tidur',fit:'Keluarga kecil',img:'seravia-tipe-2br-interior-ao28bj.jpg',den:'seravia-tipe-2br-denah-baru-islxrv.png',d:'Tipe terluas di Seravia Bassura City.'}];
-let cur=0;
+ {n:'Studio',a:'21–22',kt:'Tanpa kamar terpisah',fit:'Pekerja lajang',img:'seravia-tipe-studio-interior-skmirl.jpg',den:'seravia-tipe-studio-denah-baru-ic2mil.png',d:'Paling ringkas. Untuk memulai.'},
+ {n:'1 Bedroom',a:'26–30',kt:'1 kamar tidur',fit:'Pasangan muda',img:'seravia-tipe-1br-interior-8jkte3.jpg',den:'seravia-tipe-1br-denah-baru-gdqh5d.png',d:'Lebih lapang dari Studio. Kamar tidur terpisah.'},
+ {n:'2 Bedroom',a:'32–39',kt:'2 kamar tidur',fit:'Keluarga kecil',img:'seravia-tipe-2br-interior-ao28bj.jpg',den:'seravia-tipe-2br-denah-baru-islxrv.png',d:'Tipe terluas di Seravia.'}];
 units.forEach(u=>{const i=new Image();i.src=IMG+u.img});
-function setU(i){cur=i;const u=units[i];
+function setU(i,anim){const u=units[i];
   $$('#utabs button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));
   $('#uImg').src=IMG+u.img;$('#uImg').alt='Contoh interior tipe '+u.n;
-  $('#uName').textContent=u.n;$('#uArea').innerHTML=u.a+' m²<small>SGA</small>';$('#uDesc').textContent=u.d;$('#uKt').textContent=u.kt;$('#uFit').textContent=u.fit;
-  const t=$('#uTxt'),f=$('#uImg');[t,f].forEach(el=>{el.classList.remove('fade');void el.offsetWidth;el.classList.add('fade')});
-  $('#dnName').textContent='Denah '+u.n;$('#dnArea').textContent='SGA '+u.a+' m²';$('#dnImg').src=IMG+u.den;$('#dnImg').alt='Denah tipe '+u.n;}
-$$('#utabs button').forEach(b=>b.addEventListener('click',()=>setU(+b.dataset.u)));setU(0);
+  $('#uName').textContent=u.n;$('#uArea').innerHTML=u.a+'<small>m² SGA</small>';$('#uDesc').textContent=u.d;$('#uKt').textContent=u.kt;$('#uFit').textContent=u.fit;
+  if(anim)[$('#uTxt'),$('#uImg')].forEach(el=>{el.classList.remove('fade');void el.offsetWidth;el.classList.add('fade')});
+  $('#dnName').textContent=u.n;$('#dnArea').textContent='SGA '+u.a+' m²';$('#dnImg').src=IMG+u.den;$('#dnImg').alt='Denah tipe '+u.n;}
+$$('#utabs button').forEach(b=>b.addEventListener('click',()=>setU(+b.dataset.u,true)));setU(0,false);
 
-/* facilities (labels are part of the icon images) */
+/* facilities (labels are baked into the icon images) */
 const fac=[['Swimming Pool','swimming-pool-2ohrdz'],['Kids Pool','kids-pool-3ybahl'],['Children Playground','children-playground-mby7c6'],['Jogging Track','jogging-track-vt5efw'],['Fitness Center','fitness-center-6v2neo'],['Shopping Mall','shopping-mall-h3eenv'],['Supermarket','supermarket-ojicfa'],['Food Court','food-court-nkxnfi'],['Cafe','cafe-tc7x61'],['Commercial Area','commercial-area-ves7cu'],['ATM Center','atm-center-kfai4n'],['Access Card','access-card-psmpuf']];
 $('#fgrid').innerHTML=fac.map(([n,f])=>`<div><img src="${IMG}seravia-bassura-city-fasilitas-${f}.png" alt="${n}" title="${n}" loading="lazy"></div>`).join('');
 
-/* nearby */
-const poi={'Transportasi':['transportasi-jx44wx',['Tol Becakayu','Tol Dalam Kota','Tol Jakarta-Cikampek','St. KRL Jatinegara','St. KRL Tebet','St. KRL Cawang','St. LRT Cawang','St. Halim (Whoosh & LRT)','Bandara Halim Perdanakusuma']],
- 'Kesehatan':['kesehatan-egckjm',['RS Premier Jatinegara','RS Hermina Jatinegara','RSUP Persahabatan','RSU UKI','St. Carolus Hospital','RSCM']],
+/* nearby maps */
+const poi={'Kesehatan':['kesehatan-egckjm',['RS Premier Jatinegara','RS Hermina Jatinegara','RSUP Persahabatan','RSU UKI','St. Carolus Hospital','RSCM']],
  'Pendidikan':['pendidikan-6dsqm1',['Sekolah Santo Antonius','Al Wildan Islamic School','Labschool Rawamangun','Kampus UI Salemba','Universitas Kristen Indonesia','Universitas Mpu Tantular','ITL Trisakti','Universitas Negeri Jakarta','Universitas Borobudur','Universitas Darma Persada']],
- 'Hiburan':['hiburan-belanja-kdqpfp',['Kota Kasablanka','Tebet Eco Park','Arion Mall','Gelora Bung Karno','Jakarta International Velodrome','Grand Indonesia','Buaran Plaza','Pusat Grosir Cililitan','Lippo Plaza Kramat Jati','Tamini Square']]};
+ 'Hiburan':['hiburan-belanja-kdqpfp',['Kota Kasablanka','Tebet Eco Park','Arion Mall','Gelora Bung Karno','Jakarta International Velodrome','Grand Indonesia','Buaran Plaza','Pusat Grosir Cililitan','Lippo Plaza Kramat Jati','Tamini Square']],
+ 'Transportasi':['transportasi-jx44wx',['Tol Becakayu','Tol Dalam Kota','Tol Jakarta-Cikampek','St. KRL Jatinegara','St. KRL Tebet','St. KRL Cawang','St. LRT Cawang','St. Halim (Whoosh & LRT)','Bandara Halim Perdanakusuma']]};
 function poiShow(k){$$('#mtabs button').forEach(b=>b.setAttribute('aria-selected',b.textContent===k));
-  const im=$('#mImg');im.src=IMG+'seravia-bassura-city-peta-'+poi[k][0]+'.jpg';im.alt='Peta '+k+' sekitar Seravia';
-  $('#mList').innerHTML=poi[k][1].map(x=>`<li>${x}</li>`).join('')}
+  const im=$('#mImg');im.src=IMG+'seravia-bassura-city-peta-'+poi[k][0]+'.jpg';im.alt='Peta '+k.toLowerCase()+' sekitar Seravia';
+  $('#mList').innerHTML=poi[k][1].map(x=>`<li>${x.replace(/&/g,'&amp;')}</li>`).join('')}
 $('#mtabs').innerHTML=Object.keys(poi).map(k=>`<button role="tab">${k}</button>`).join('');
-$$('#mtabs button').forEach(b=>b.addEventListener('click',()=>poiShow(b.textContent)));poiShow('Transportasi');
+$$('#mtabs button').forEach(b=>b.addEventListener('click',()=>poiShow(b.textContent)));poiShow('Kesehatan');
 
 /* FAQ */
 const FAQ=[
- ['Apa itu Seravia Bassura City?','Cluster apartemen FLPP bersubsidi oleh Synthesis Development di superblok Bassura City, Jakarta Timur. Bagian dari dukungan Program 3 Juta Rumah, ditujukan sebagai hunian pertama.'],
- ['Siapa saja yang bisa membeli?','WNI usia minimal 21 tahun atau sudah menikah, belum memiliki rumah, belum pernah menerima subsidi perumahan, dan penghasilan sesuai batas FLPP. Wajib lolos analisis kredit bank penyalur.'],
- ['Berapa DP, bunga, dan tenornya?','DP mulai 1%*, bunga tetap 6%* sepanjang masa kredit, tenor (lama cicilan) hingga 30 tahun*. Cicilan mulai Rp1 jutaan*/bulan, pasti sampai lunas. *S&K berlaku.'],
- ['Bagaimana cara tahu harga dan simulasi cicilan?','Gratis. Isi formulir cek kelayakan di halaman ini. Tim pemasaran akan membuat simulasi sesuai unit yang kamu minati.'],
- ['Apakah bebas PPN dan BPHTB? Ada biaya lain?','Bebas PPN 100% dan BPHTB*. Biaya lain seperti IPL, utilitas, dan administrasi tetap dapat berlaku sesuai ketentuan.'],
- ['Wirausaha atau yang belum menikah bisa mengajukan?','Bisa. Penghasilan tetap maupun tidak tetap boleh mengajukan, dan yang belum menikah boleh selama usia minimal 21 tahun.'],
- ['Berkas apa saja yang dibutuhkan?','KTP, KK, akta nikah/dokumen status, NPWP/SPT, slip gaji/surat keterangan penghasilan, surat keterangan kerja, rekening koran (jika diminta), surat pernyataan belum punya rumah, surat pernyataan belum pernah terima subsidi, dan surat pemesanan unit.'],
- ['Bagaimana langkah membelinya?','Isi formulir minat, lalu konsultasi & cek kelayakan gratis, pilih unit, dan terakhir pengajuan KPA subsidi ke bank penyalur.'],
- ['Apa saja tipe unitnya?','Studio (SGA 21–22 m²), 1 Bedroom (26–30 m²), dan 2 Bedroom (32–39 m²).'],
- ['Seberapa dekat ke transportasi umum?','±5 menit ke KRL Tebet & Jatinegara, ±10 menit ke LRT Cawang & Whoosh Halim, ±7 menit ke Bandara Halim. Kawasan dilalui Transjakarta.'],
- ['Apakah unitnya terbatas?','Ya. Cek ketersediaan terbaru lewat formulir agar tidak kehabisan pilihan unit.']];
+ ['Apa itu Seravia Bassura City?','Cluster apartemen FLPP bersubsidi oleh Synthesis Development di superblok Bassura City, Jakarta Timur. Bagian dari Program 3 Juta Rumah. Untuk hunian pertama.'],
+ ['Apa itu FLPP?','Program subsidi KPR dari pemerintah. Bunganya tetap 6%* sampai lunas, DP mulai 1%*. *S&K berlaku.'],
+ ['Siapa saja yang bisa membeli?','WNI usia minimal 21 tahun atau sudah menikah, belum punya rumah, belum pernah dapat subsidi perumahan, dan penghasilan sesuai batas FLPP. Wajib lolos analisis kredit bank penyalur.'],
+ ['Berapa DP, bunga, dan tenornya?','DP mulai 1%*, bunga tetap 6%* sepanjang masa kredit, tenor (lama cicilan) hingga 30 tahun*. Cicilan mulai Rp1 jutaan*/bulan. *S&K berlaku.'],
+ ['Berapa harganya?','Harga dan simulasi cicilan diberikan gratis lewat formulir. Tim pemasaran menghitung sesuai unit pilihanmu.'],
+ ['Bebas PPN dan BPHTB? Ada biaya lain?','Bebas PPN 100% dan BPHTB (pajak beli properti)*. Biaya lain seperti IPL, utilitas, dan administrasi dapat berlaku.'],
+ ['Wirausaha atau belum menikah bisa?','Bisa. Penghasilan tetap maupun tidak tetap boleh. Belum menikah boleh, asal usia minimal 21 tahun.'],
+ ['Berkas apa saja?','KTP, KK, akta nikah/dokumen status, NPWP/SPT, slip gaji/keterangan penghasilan, surat keterangan kerja, rekening koran (jika diminta), pernyataan belum punya rumah, pernyataan belum pernah terima subsidi, dan surat pemesanan unit.'],
+ ['Bagaimana langkahnya?','Isi formulir minat. Konsultasi dan cek kelayakan gratis. Pilih unit. Lalu pengajuan KPA subsidi ke bank penyalur.'],
+ ['Apa saja tipe unitnya?','Studio (SGA 21–22 m²), 1 Bedroom (26–30 m²), dan 2 Bedroom (32–39 m²). SGA = semi gross area.'],
+ ['Seberapa dekat ke transportasi umum?','±5 menit ke KRL Tebet & Jatinegara, ±10 menit ke LRT Cawang & Whoosh Halim, ±7 menit ke Bandara Halim. Dilalui Transjakarta.'],
+ ['Unitnya terbatas?','Ya. Cek ketersediaan terbaru lewat formulir.']];
 $('#faqList').innerHTML=FAQ.map(([q,a])=>`<details class="rv"><summary>${q}</summary><p>${a.replace(/&/g,'&amp;')}</p></details>`).join('');
 $$('#faqList .rv').forEach(el=>io.observe(el));
 $$('#faqList details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('#faqList details').forEach(o=>{if(o!==d)o.open=false})}));
