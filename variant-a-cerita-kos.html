@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Seravia Bassura City — Udahan Ngekos, Mulai Punya Sendiri</title>
+<title>Seravia Bassura City — Stop Bayar Kos, Mulai Nyicil Apartemen Sendiri</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
@@ -69,12 +69,12 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 @keyframes blob{0%,100%{border-radius:42% 58% 46% 54%/48% 42% 58% 52%}50%{border-radius:54% 46% 58% 42%/42% 56% 44% 58%}}
 .bub{position:absolute;background:#fff;border-radius:18px;padding:10px 14px;font:800 14px/1.35 Nunito,sans-serif;box-shadow:0 12px 30px -14px rgba(0,0,0,.35);max-width:210px;z-index:2}
-.bub small{display:block;font:700 11px Lato,sans-serif;color:var(--muted);margin-bottom:2px}
+.bub small{display:block;font:700 12px Lato,sans-serif;color:var(--muted);margin-bottom:2px}
 .bub.l{left:-14px;top:24px;border-bottom-left-radius:4px;animation:float 5s ease-in-out infinite}
 .bub.r{right:-6px;bottom:84px;background:#dcf8c6;border-bottom-right-radius:4px;animation:float 5s 1.2s ease-in-out infinite}
 .tower-card{position:absolute;left:4px;bottom:0;width:132px;background:#fff;padding:6px 6px 8px;border-radius:14px;transform:rotate(-6deg);box-shadow:0 14px 30px -14px rgba(0,0,0,.4);z-index:2;animation:float 6s .5s ease-in-out infinite}
 .tower-card img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 40%;border-radius:9px}
-.tower-card span{display:block;font:800 11px/1.25 Nunito,sans-serif;color:var(--navy);margin-top:6px;text-align:center}
+.tower-card span{display:block;font:800 12px/1.25 Nunito,sans-serif;color:var(--navy);margin-top:6px;text-align:center}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
 .orn{position:absolute;pointer-events:none;z-index:0;opacity:.95}
 .orn.spin{animation:spin 40s linear infinite}
@@ -424,7 +424,7 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
   .svb-row div::before{left:10px;width:20px;height:20px}
   .ba,.save{gap:10px}
   .bacol ul{padding:10px 12px;font-size:13px}
-  .bacol .ph b{font-size:11.5px;padding:4px 9px;left:8px;bottom:8px}
+  .bacol .ph b{font-size:12px;padding:4px 9px;left:8px;bottom:8px}
   .bacol li{flex-direction:column;gap:0}.bacol li b{text-align:left}
   .save .n{font-size:30px}
   .lvs{gap:10px}.lv .tx{padding:12px}.lv h4{font-size:16px}.lv ul{font-size:13px}
@@ -438,6 +438,29 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .rv{opacity:1;transform:none}
 }
+/* mobile-perf v1 */
+@media (max-width:760px),(pointer:coarse){
+  *,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+}
+/* mobile-perf v2 (variant-a) */
+.anim-off,.anim-off *,.anim-off *::before,.anim-off *::after{animation-play-state:paused!important}
+@media (max-width:760px),(pointer:coarse){
+  .hero-photo{animation:none}
+  .orn.spin,.st .emo,.tl::before{animation:none}
+  .st .emo{rotate:-6deg}
+  .rv{transition-duration:.45s}
+  .nav{background:#fff7ea}
+  .nav.scrolled{background:#fff}
+}
+.day .h2 .hl{color:var(--yellow)}.day .h2 .hl::after{display:none}
+@media (max-width:640px){
+  .why figure:first-child figcaption span{display:block;font-size:13px}
+  .h2{text-wrap:balance}
+  .dh{gap:12px}.dh .stk{width:40px;height:40px;border-radius:12px}.dx{width:38px;height:38px}
+  .df{gap:8px}.df .sk{flex-basis:100%}
+}
 </style>
 </head>
 <body>
@@ -446,9 +469,9 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Seravia Bassura City"><img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-logo-n4tr5v.png" alt="Seravia Bassura City" width="112" height="38"></a>
     <ul>
-      <li><a href="#kosmeter">Kos-meter</a></li>
-      <li><a href="#cerita">Ceritanya</a></li>
-      <li><a href="#sehari">Sehari di Seravia</a></li>
+      <li><a href="#kosmeter">Hitung Biaya Kos</a></li>
+      <li><a href="#cerita">Keunggulan</a></li>
+      <li><a href="#sehari">Lokasi</a></li>
       <li><a href="#unit">Tipe Unit</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
@@ -462,9 +485,9 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
   <img class="orn" src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-ornamen-alamanda-kuning-javzyn.webp" alt="" style="width:90px;left:-24px;bottom:30px;opacity:.7">
   <div class="wrap">
     <div>
-      <span class="chip rv"><b>Halo, anak kos 👋</b> <span class="c2">Ini buat kamu yang kerja di Jakarta</span></span>
-      <h1 class="rv d1">Udah Berapa Tahun <span class="strike">Bayarin Kos Orang</span>? <em>Saatnya Nyicil Punya Sendiri.</em></h1>
-      <p class="sub rv d2">Tiap bulan uangmu tetap keluar — bedanya, di <strong>Seravia Bassura City</strong> unitnya jadi milikmu. Apartemen FLPP bersubsidi di superblok Bassura City, Jakarta Timur, dengan <strong>cicilan mulai Rp1 jutaan*/bulan</strong>, pasti sampai lunas.</p>
+      <span class="chip rv"><b>Halo, anak kos 👋</b> <span class="c2">Apartemen FLPP di Jakarta Timur</span></span>
+      <h1 class="rv d1">Stop <span class="strike">Bayar Kos</span>. <em>Mulai Nyicil Apartemen Sendiri.</em></h1>
+      <p class="sub rv d2"><strong>DP mulai 1%*</strong>, <strong>cicilan mulai Rp1 jutaan*</strong> sampai lunas, 5 menit ke KRL. Apartemen FLPP di superblok Bassura City, Jakarta Timur.</p>
       <div class="stats rv d3">
         <div class="stat hot"><div class="n"><span data-count="1">1</span>%<sup>*</sup></div><div class="l">DP mulai</div></div>
         <div class="stat"><div class="n"><span data-count="6">6</span>%<sup>*</sup></div><div class="l">bunga tetap</div></div>
@@ -472,7 +495,7 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
       </div>
       <div class="ctas rv d4">
         <a class="btn btn-o" href="#daftar">Cek Kelayakan Gratis →</a>
-        <a class="btn btn-g" href="#kosmeter">Hitung uang kos-ku dulu</a>
+        <a class="btn btn-g" href="#unit">Lihat Tipe Unit</a>
       </div>
       <p class="sk rv d5" style="margin-top:12px">*S&amp;K berlaku. Bebas PPN 100% &amp; BPHTB*. Biaya lain (IPL, utilitas, admin) dapat berlaku.</p>
     </div>
@@ -489,9 +512,9 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
 <section class="sec" id="kosmeter" style="padding-top:40px">
   <div class="wrap">
     <div class="center">
-      <span class="kick rv">🧮 Kos-meter</span>
-      <h2 class="h2 rv d1">Coba Hitung: Udah <span class="hl">Habis Berapa</span> Buat Kos?</h2>
-      <p class="lead rv d2">Geser dua slider di bawah. Jujur aja, nggak ada yang lihat kok. 😉</p>
+      <span class="kick rv">Hitung Biaya Kos</span>
+      <h2 class="h2 rv d1">Sudah <span class="hl">Habis Berapa</span> untuk Bayar Kos?</h2>
+      <p class="lead rv d2">Geser slider dan lihat total uang sewa yang sudah keluar tanpa jadi milikmu.</p>
     </div>
     <div class="meter rv d2">
       <div class="in">
@@ -514,9 +537,9 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
         <div class="zero"><b>0 m²</b> yang jadi milikmu dari semua itu. 🫠</div>
         <p class="more5">Kalau lanjut ngekos 5 tahun lagi dengan tarif yang sama, bertambah <b id="plus5">Rp90.000.000</b> lagi.</p>
         <div class="vs-card">
-          <h3>Tiap bulan tetap bayar, tapi <em>jadi milikmu.</em></h3>
-          <p>Di Seravia, cicilan mulai Rp1 jutaan*/bulan dengan bunga tetap 6%* — pasti sampai lunas, tenor hingga 30 tahun*.</p>
-          <a class="btn btn-o" href="#daftar">Minta Simulasi Cicilan Gratis</a>
+          <h3>Sama-sama bayar tiap bulan, tapi <em>jadi milikmu.</em></h3>
+          <p>Cicilan mulai Rp1 jutaan*/bulan, bunga tetap 6%* sampai lunas, tenor hingga 30 tahun*.</p>
+          <a class="btn btn-o" href="#daftar">Minta Simulasi Gratis</a>
           <p class="sk">*S&amp;K berlaku. Angka di atas hanya dari input kamu, bukan simulasi harga unit.</p>
         </div>
       </div>
@@ -528,8 +551,8 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
 <section class="sec" id="kenalan" style="padding-top:30px">
   <div class="wrap about">
     <div>
-      <span class="kick rv">💬 Kenalan dulu</span>
-      <h2 class="h2 rv d1">Eh, Seravia Itu <span class="hl">Apa Sih?</span></h2>
+      <span class="kick rv">Tentang Seravia</span>
+      <h2 class="h2 rv d1">Apartemen FLPP di <span class="hl">Superblok</span> Jakarta Timur</h2>
       <div class="chat">
         <div class="msg me rv d1">Seravia itu apartemen apa sih? Kok cicilannya bisa segitu? 🤔</div>
         <div class="msg them rv d2"><div class="who"><img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-logo-bunga-lxdt8t.png" alt="">Seravia</div>Seravia Bassura City itu <strong>cluster apartemen FLPP bersubsidi</strong> di superblok Bassura City, Jl. Jenderal Basuki Rachmat No. 1A, Jatinegara, Jakarta Timur. 🏙️</div>
@@ -547,59 +570,59 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
   </div>
 </section>
 
-<!-- STORY CHAPTERS -->
+<!-- KEUNGGULAN -->
 <section class="sec story" id="cerita">
   <div class="wrap">
     <div class="center">
-      <span class="kick rv">📖 6 babak</span>
-      <h2 class="h2 rv d1">Dari Anak Kos ke <span class="hl">Punya Kunci Sendiri</span></h2>
-      <p class="lead rv d2">Tiap kartu = satu babak cerita. Tap yang bikin kamu paling penasaran.</p>
+      <span class="kick rv">Kenapa Seravia?</span>
+      <h2 class="h2 rv d1">6 Alasan Anak Kos <span class="hl">Pindah ke Seravia</span></h2>
+      <p class="lead rv d2">Cicilan pasti, lokasi strategis, syarat mudah. Ketuk kartu untuk lihat detailnya.</p>
     </div>
     <div class="grid-st">
       <button class="st rv d1" data-open="d-svb">
         <span class="emo">🤔</span>
-        <div class="top"><div class="stk"><img src="assets/crops/langka-4.jpg" alt=""></div><div><div class="bab">Babak 1</div><div class="tag">Sewa vs Beli</div></div></div>
-        <h3>Sama-sama Bayar Tiap Bulan, Kok Endingnya Beda?</h3>
-        <p class="hook">6 perbedaan yang bikin kamu mikir dua kali sebelum transfer uang kos lagi.</p>
-        <span class="go">Buka babak ini <span class="arr">→</span></span>
+        <div class="top"><div class="stk"><img src="assets/crops/langka-4.jpg" alt=""></div><div><div class="bab">Sewa vs Beli</div><div class="tag">Bayar sama, jadi milikmu</div></div></div>
+        <h3>Sama-sama Bayar Tiap Bulan, Tapi Beda Cerita!</h3>
+        <p class="hook">Uang kos habis tiap bulan. Cicilan di Seravia jadi aset milikmu.</p>
+        <span class="go">Lihat perbandingan <span class="arr">→</span></span>
       </button>
       <button class="st rv d2" data-open="d-time">
         <span class="emo">⏰</span>
-        <div class="top"><div class="stk"><img src="assets/crops/before.jpg" alt="" style="object-position:50% 15%"></div><div><div class="bab">Babak 2</div><div class="tag">Less time di jalan</div></div></div>
-        <h3>Pulang Jam 19:45 atau 17:45? Kamu Pilih Mana?</h3>
-        <p class="hook">Hemat ±60 jam dan ±Rp2,2 jt tiap bulan cuma dari pindah lokasi.</p>
-        <span class="go">Buka babak ini <span class="arr">→</span></span>
+        <div class="top"><div class="stk"><img src="assets/crops/before.jpg" alt="" style="object-position:50% 15%"></div><div><div class="bab">Hemat Waktu</div><div class="tag">Less time di jalan</div></div></div>
+        <h3>Sampai Rumah 17:45, Bukan&nbsp;19:45</h3>
+        <p class="hook">Hemat ±60 jam dan ±Rp2,2 jt ongkos tiap bulan.</p>
+        <span class="go">Lihat hitungannya <span class="arr">→</span></span>
       </button>
       <button class="st rv d3" data-open="d-lvs">
         <span class="emo">🛍️</span>
-        <div class="top"><div class="stk"><img src="assets/crops/face-seravia.jpg" alt="" style="object-position:50% 10%"></div><div><div class="bab">Babak 3</div><div class="tag">Luar kawasan vs Seravia</div></div></div>
-        <h3>Mau Makan Aja Harus Pindah Tempat Dulu?</h3>
-        <p class="hook">Belanja, kuliner, hiburan — di Seravia semuanya satu kawasan.</p>
-        <span class="go">Buka babak ini <span class="arr">→</span></span>
+        <div class="top"><div class="stk"><img src="assets/crops/face-seravia.jpg" alt="" style="object-position:50% 10%"></div><div><div class="bab">Satu Kawasan</div><div class="tag">Mall@Bassura selangkah</div></div></div>
+        <h3>Belanja, Kuliner, Hiburan Tanpa Jauh-jauh</h3>
+        <p class="hook">Semua kebutuhan harian ada dalam satu kawasan superblok.</p>
+        <span class="go">Lihat bedanya <span class="arr">→</span></span>
       </button>
       <button class="st rv d1" data-open="d-langka">
         <span class="emo">💎</span>
-        <div class="top"><div class="stk"><img src="assets/crops/langka-3.jpg" alt=""></div><div><div class="bab">Babak 4</div><div class="tag">Kesempatan langka</div></div></div>
-        <h3>6 Hal yang Jarang Banget Ketemu Barengan</h3>
-        <p class="hook">Superblok + program pemerintah + unit terbatas. Kapan lagi?</p>
-        <span class="go">Buka babak ini <span class="arr">→</span></span>
+        <div class="top"><div class="stk"><img src="assets/crops/langka-3.jpg" alt=""></div><div><div class="bab">Unit Terbatas</div><div class="tag">Kesempatan langka</div></div></div>
+        <h3>Superblok + Subsidi FLPP, Jumlahnya Terbatas</h3>
+        <p class="hook">Didukung program pemerintah, bebas PPN 100% &amp; BPHTB*. Kapan lagi?</p>
+        <span class="go">Lihat 6 keunggulannya <span class="arr">→</span></span>
       </button>
       <button class="st rv d2" data-open="d-lokasi">
         <span class="emo">📍</span>
-        <div class="top"><div class="stk"><img src="assets/crops/kota-1.jpg" alt=""></div><div><div class="bab">Babak 5</div><div class="tag">Lokasi &amp; akses</div></div></div>
-        <h3>Kantor di Kuningan–Sudirman? Sejalur, Kok.</h3>
+        <div class="top"><div class="stk"><img src="assets/crops/kota-1.jpg" alt=""></div><div><div class="bab">Lokasi Strategis</div><div class="tag">±5 menit ke KRL</div></div></div>
+        <h3>Sejalur ke Kuningan &amp; Sudirman</h3>
         <p class="hook">±5 menit ke KRL &amp; tol, ±10 menit ke LRT Cawang &amp; Whoosh Halim.</p>
-        <span class="go">Buka babak ini <span class="arr">→</span></span>
+        <span class="go">Lihat lokasi &amp; akses <span class="arr">→</span></span>
       </button>
       <button class="st rv d3" data-open="d-syarat">
         <span class="emo">✅</span>
-        <div class="top"><div class="stk"><img src="assets/crops/langka-2.jpg" alt=""></div><div><div class="bab">Babak 6</div><div class="tag">Syarat &amp; berkas</div></div></div>
-        <h3>“Aku Bisa Nggak, Ya?” Cek Sendiri 30 Detik</h3>
-        <p class="hook">Belum nikah? Wirausaha? Tenang — dua-duanya bisa ajukan.</p>
-        <span class="go">Buka babak ini <span class="arr">→</span></span>
+        <div class="top"><div class="stk"><img src="assets/crops/langka-2.jpg" alt=""></div><div><div class="bab">Syarat Mudah</div><div class="tag">Cek dalam 30 detik</div></div></div>
+        <h3>Belum Menikah atau Wirausaha? Tetap Bisa.</h3>
+        <p class="hook">Cek syarat dasarnya sendiri dan lihat 10 berkas yang perlu disiapkan.</p>
+        <span class="go">Cek syaratnya <span class="arr">→</span></span>
       </button>
     </div>
-    <p class="swipe">Geser buat babak berikutnya <i>👉</i></p>
+    <p class="swipe">Geser untuk alasan lainnya <i>→</i></p>
   </div>
 </section>
 
@@ -607,9 +630,9 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
 <section class="sec day" id="sehari">
   <img class="orn spin" src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-ornamen-melati-putih-hhft2n.webp" alt="" style="width:130px;right:-40px;top:30px;opacity:.25">
   <div class="wrap">
-    <span class="kick rv">🌤️ Sehari di Seravia</span>
-    <h2 class="h2 rv d1">Bangun Lebih Siang, Pulang Lebih Sore. Enak, Kan?</h2>
-    <p class="lead rv d2">Ilustrasi hari kerja kalau kamu tinggal di Seravia (perkiraan, tergantung rute &amp; lalu lintas).</p>
+    <span class="kick rv">Lokasi Strategis</span>
+    <h2 class="h2 rv d1">Less Time di Jalan, <span class="hl">More Time buat Kamu</span></h2>
+    <p class="lead rv d2">Contoh hari kerja dari Seravia. Perkiraan, tergantung rute &amp; lalu lintas.</p>
     <div class="tl">
       <div class="tp rv d1"><div class="dot">☕</div><div class="time">07:30</div><h4>Berangkat santai</h4><p>Sarapan dulu, baru jalan. KRL Tebet &amp; Jatinegara ±5 menit, Tol Becakayu &amp; Dalam Kota ±5 menit.</p></div>
       <div class="tp rv d2"><div class="dot">🏢</div><div class="time">±4 km</div><h4>Sampai kantor</h4><p>Sejalur Kasablanka–Tebet, akses mudah ke Kota Kasablanka, Kuningan City, Rasuna Said &amp; Sudirman.</p></div>
@@ -617,7 +640,7 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
       <div class="tp rv d4"><div class="dot">🍜</div><div class="time">Malam</div><h4>Santai bareng orang tersayang</h4><p>Makan malam di rumah, atau jalan kaki ke Mall@Bassura yang selangkah. Nggak ada lagi pulang kemalaman.</p></div>
     </div>
     <div class="dulu rv">
-      <span class="t">Bandingin sama dulu:</span>
+      <span class="t">Kalau tinggal jauh:</span>
       <img src="assets/crops/before.jpg" alt="Berboncengan motor di jalanan" style="width:96px;aspect-ratio:284/217;object-fit:cover;object-position:50% 15%;border-radius:12px"><span>Berangkat <s>05:30</s>, tiba <s>19:45</s>, ±28 km sekali jalan, ±3,5 jam/hari di jalan</span>
       <button class="btn btn-o" data-open="d-time">Lihat hitungannya</button>
     </div>
@@ -627,9 +650,9 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
 <!-- UNITS -->
 <section class="sec" id="unit">
   <div class="wrap">
-    <span class="kick rv">🛋️ Tipe unit</span>
-    <h2 class="h2 rv d1">Mulai dari Mana? <span class="hl">Pilih Ukuranmu</span></h2>
-    <p class="lead rv d2">Luas dalam SGA (semi gross area). Tekan “Denah” buat lihat tata ruangnya.</p>
+    <span class="kick rv">Tipe Unit &amp; Denah</span>
+    <h2 class="h2 rv d1">Studio, 1BR, 2BR. <span class="hl">Pilih Ukuranmu</span></h2>
+    <p class="lead rv d2">Luas dalam SGA (semi gross area). Pilih “Denah” untuk lihat tata ruangnya.</p>
     <div class="units">
       <div class="utabs rv d1" role="tablist">
         <button class="utab" role="tab" aria-selected="true" data-u="0"><span class="sga">21–22 m²</span><b>Studio</b><span>Paling ringkas buat mulai</span></button>
@@ -646,7 +669,7 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
         <div class="uinfo">
           <div><h3 id="uName">Studio · 21–22 m²</h3></div>
           <p id="uDesc">Pilihan paling ringkas untuk memulai hunian pertamamu.</p>
-          <a class="btn btn-t" href="#daftar">Tanya harga &amp; ketersediaan</a>
+          <a class="btn btn-t" href="#daftar">Minta Price List</a>
         </div>
       </div>
     </div>
@@ -656,8 +679,8 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
 <!-- FACILITIES -->
 <section class="sec" id="fasilitas" style="padding-top:20px">
   <div class="wrap center">
-    <span class="kick rv">🏊 15 fasilitas kawasan</span>
-    <h2 class="h2 rv d1">Weekend-an Nggak Perlu <span class="hl">Jauh-jauh</span></h2>
+    <span class="kick rv">Fasilitas Kawasan</span>
+    <h2 class="h2 rv d1">15 Fasilitas, Weekend <span class="hl">Nggak Perlu Jauh</span></h2>
   </div>
   <div class="fac-mq rv d2">
     <div class="fac-track" id="facTrack"></div>
@@ -669,8 +692,8 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
 <section class="sec" id="faq" style="padding-top:40px">
   <div class="wrap faq">
     <div>
-      <span class="kick rv">🙋 FAQ</span>
-      <h2 class="h2 rv d1">Pertanyaan yang Sering <span class="hl">Bikin Ragu</span></h2>
+      <span class="kick rv">FAQ</span>
+      <h2 class="h2 rv d1">Pertanyaan Seputar <span class="hl">Seravia</span></h2>
       <p class="lead rv d2">Ketik kata kunci, misalnya “UMR”, “KRL”, “berkas”, atau “biaya lain”.</p>
       <label class="search rv d3"><span aria-hidden="true">🔎</span><input id="q" type="search" placeholder="Cari pertanyaan…" aria-label="Cari pertanyaan"></label>
     </div>
@@ -708,9 +731,9 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
     <div class="final">
       <img class="orn spin" src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-ornamen-peony-merah-muda-u3ufff.webp" alt="" style="width:150px;right:-30px;top:-34px;opacity:.3">
       <div style="position:relative;z-index:1">
-        <span class="kick" style="background:rgba(255,255,255,.14);color:var(--yellow)">🔑 Babak terakhir</span>
-        <h2 class="h2">Udahan Ngekosnya. <span class="hl">Mulai Babak Barumu</span> di Sini.</h2>
-        <p class="lead">Konsultasi &amp; cek kelayakan gratis, tanpa komitmen. Unit terbatas — cek lebih awal biar nggak kehabisan.</p>
+        <span class="kick" style="background:rgba(255,255,255,.14);color:var(--yellow)">Unit Terbatas</span>
+        <h2 class="h2">Stop Ngekos. <span class="hl">Amankan Unitmu</span> Sekarang.</h2>
+        <p class="lead">Konsultasi &amp; cek kelayakan gratis, tanpa komitmen. Unit hadir dalam jumlah terbatas, jangan sampai kehabisan!</p>
         <ol class="steps">
           <li>Isi formulir minat (1 menit)</li>
           <li>Konsultasi &amp; cek kelayakan gratis</li>
@@ -720,7 +743,7 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
       </div>
       <form class="lead-f" id="leadF">
         <div class="body">
-          <h3>Cek kelayakanku, dong!</h3>
+          <h3>Cek Kelayakan Gratis</h3>
           <p class="sk">Tim Seravia akan menghubungimu via WhatsApp.</p>
           <div class="fld"><label for="f-nama">Nama lengkap *</label><input id="f-nama" required autocomplete="name" placeholder="Nama sesuai KTP"></div>
           <div class="fld"><label for="f-wa">Nomor WhatsApp *</label><input id="f-wa" required type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx"></div>
@@ -728,9 +751,9 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
           <div class="fld"><label for="f-tuj">Tujuan membeli</label>
             <select id="f-tuj"><option value="">Pilih salah satu</option><option>Hunian pertama, ditempati sendiri</option><option>Hunian bersama pasangan / keluarga</option><option>Lebih dekat ke tempat kerja</option><option>Berhenti sewa / ngekos</option><option>Lainnya</option></select></div>
           <label class="chk"><input type="checkbox" required> Saya setuju data saya digunakan tim Seravia Bassura City untuk menghubungi saya terkait informasi unit.</label>
-          <button class="btn btn-o" type="submit">Kirim &amp; Minta Cek Kelayakan</button>
+          <button class="btn btn-o" type="submit">Kirim, Hubungi Saya</button>
         </div>
-        <div class="thanks"><div class="ic">🎉</div><h3>Yeay, data kamu sudah masuk!</h3><p class="sk" style="margin-top:8px">Tim Seravia akan segera menghubungimu via WhatsApp untuk cek kelayakan &amp; simulasi gratis.</p></div>
+        <div class="thanks"><div class="ic">🎉</div><h3>Terima kasih, data kamu sudah masuk!</h3><p class="sk" style="margin-top:8px">Tim Seravia akan segera menghubungimu via WhatsApp untuk cek kelayakan &amp; simulasi gratis.</p></div>
       </form>
     </div>
   </div>
@@ -747,7 +770,7 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
 
 <!-- ============ DIALOGS ============ -->
 <dialog class="pop" id="d-svb" aria-labelledby="t-svb">
-  <div class="dh"><div class="stk"><img src="assets/crops/langka-4.jpg" alt=""></div><div><div class="bab">Babak 1 · Sewa vs Beli</div><h3 id="t-svb">Sama-sama Bayar Tiap Bulan, Tapi Beda Cerita!</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div class="stk"><img src="assets/crops/langka-4.jpg" alt=""></div><div><div class="bab">Sewa vs Beli</div><h3 id="t-svb">Sama-sama Bayar Tiap Bulan, Tapi Beda Cerita!</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="svb-head"><div class="s">😕 Sewa / ngekos</div><div class="b">😎 Beli di Seravia</div></div>
     <div class="svb-row"><div class="s">Tiap bulan bayar, tapi belum jadi milik sendiri.</div><div class="b">Setiap cicilan adalah bagian dari perjalanan memiliki hunian sendiri.</div></div>
@@ -759,11 +782,11 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
     <div class="svb-tag">Bayarnya sama-sama tiap bulan, <em>bedanya yang satu jadi milikmu!</em></div>
     <details class="infog"><summary>Lihat versi infografik ↓</summary><img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-sewa-vs-beli-apartemen-mua4ji.jpg" alt="Infografik sewa vs beli apartemen Seravia" loading="lazy" width="1200" height="1400"></details>
   </div>
-  <div class="df"><span class="sk">Penasaran cicilannya? Mulai Rp1 jutaan*/bulan. *S&amp;K berlaku.</span><a class="btn btn-o" href="#daftar" data-close>Minta Simulasi Gratis</a></div>
+  <div class="df"><span class="sk">Cicilan mulai Rp1 jutaan*/bulan. *S&amp;K berlaku.</span><a class="btn btn-o" href="#daftar" data-close>Minta Simulasi Gratis</a></div>
 </dialog>
 
 <dialog class="pop" id="d-time" aria-labelledby="t-time">
-  <div class="dh"><div class="stk"><img src="assets/crops/before.jpg" alt="" style="object-position:50% 15%"></div><div><div class="bab">Babak 2 · Less time di jalan</div><h3 id="t-time">Lebih Sedikit di Jalan, Lebih Banyak Buat Hidup</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div class="stk"><img src="assets/crops/before.jpg" alt="" style="object-position:50% 15%"></div><div><div class="bab">Hemat Waktu &amp; Ongkos</div><h3 id="t-time">Hemat ±60&nbsp;Jam &amp; ±Rp2,2&nbsp;jt Tiap Bulan</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="ba">
       <div class="bacol bef"><div class="ph"><img src="assets/crops/before.jpg" alt="Pasangan berboncengan motor di jalanan macet"><b>Tinggal jauh 😩</b></div>
@@ -778,11 +801,11 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
     <p class="sk" style="margin-top:12px">Ilustrasi perkiraan; waktu &amp; biaya aktual tergantung rute, moda, dan kondisi lalu lintas.</p>
     <details class="infog"><summary>Lihat versi infografik ↓</summary><img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-less-time-di-jalan-x90qpf.jpg" alt="Infografik less time di jalan" loading="lazy" width="1200" height="1400"></details>
   </div>
-  <div class="df"><span class="sk">Waktu 2,5 hari ekstra tiap bulan — mau dipakai buat apa?</span><a class="btn btn-o" href="#daftar" data-close>Cek Kelayakan Gratis</a></div>
+  <div class="df"><span class="sk">Setara 2,5 hari ekstra tiap bulan. Ilustrasi perkiraan.</span><a class="btn btn-o" href="#daftar" data-close>Cek Kelayakan Gratis</a></div>
 </dialog>
 
 <dialog class="pop" id="d-lvs" aria-labelledby="t-lvs">
-  <div class="dh"><div class="stk"><img src="assets/crops/face-seravia.jpg" alt="" style="object-position:50% 10%"></div><div><div class="bab">Babak 3 · Luar kawasan vs Seravia</div><h3 id="t-lvs">Satu Kawasan, Semua Kebutuhan Kelar</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div class="stk"><img src="assets/crops/face-seravia.jpg" alt="" style="object-position:50% 10%"></div><div><div class="bab">Satu Kawasan</div><h3 id="t-lvs">Satu Kawasan, Semua Kebutuhan Kelar</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="lvs">
       <div class="lv lu"><div class="ph"><img src="assets/crops/face-luar.jpg" alt="Pria terlihat bingung sambil menelepon"></div><div class="tx"><h4>Tinggal di luar kawasan</h4><ul><li>Harus pindah tempat buat belanja</li><li>Harus pindah tempat cari makan</li><li>Harus pindah tempat buat nonton &amp; hiburan</li><li>Aktivitas harian serba bolak-balik</li></ul></div></div>
@@ -790,11 +813,11 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
     </div>
     <p class="note">💡 Waktu di jalan berkurang, waktu buat diri sendiri &amp; keluarga bertambah.</p>
   </div>
-  <div class="df"><span class="sk">Superblok Bassura City, Jatinegara, Jakarta Timur.</span><a class="btn btn-o" href="#daftar" data-close>Mau Tinggal di Sini</a></div>
+  <div class="df"><span class="sk">Superblok Bassura City, Jatinegara, Jakarta Timur.</span><a class="btn btn-o" href="#daftar" data-close>Jadwalkan Survei</a></div>
 </dialog>
 
 <dialog class="pop" id="d-langka" aria-labelledby="t-langka">
-  <div class="dh"><div class="stk"><img src="assets/crops/langka-3.jpg" alt=""></div><div><div class="bab">Babak 4 · Kesempatan langka</div><h3 id="t-langka">Punya Apartemen di Tengah Kota Jakarta!</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div class="stk"><img src="assets/crops/langka-3.jpg" alt=""></div><div><div class="bab">Unit Terbatas</div><h3 id="t-langka">Punya Apartemen di Tengah Kota Jakarta!</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="lgrid">
       <div class="lk"><div class="ph"><img src="assets/crops/langka-1.jpg" alt="Foto udara kawasan superblok"><span class="no">01</span></div><p>Berada dalam kawasan superblock</p></div>
@@ -804,13 +827,13 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
       <div class="lk"><div class="ph"><img src="assets/crops/langka-5.jpg" alt="Simbol persen"><span class="no">05</span></div><p>DP 1%*, rate hanya 6%*, tenor hingga 30 th*</p></div>
       <div class="lk"><div class="ph"><img src="assets/crops/langka-6.jpg" alt="Tulisan bebas PPN"><span class="no">06</span></div><p>Bebas biaya BPHTB &amp; PPN 100%</p></div>
     </div>
-    <p class="closing">Kapan lagi? Beli Apartemen Superblock dengan Skema FLPP!</p>
+    <p class="closing">Kapan lagi? Apartemen Superblok dengan Skema FLPP!</p>
   </div>
-  <div class="df"><span class="sk">*S&amp;K berlaku.</span><a class="btn btn-o" href="#daftar" data-close>Amankan Kesempatanku</a></div>
+  <div class="df"><span class="sk">*S&amp;K berlaku.</span><a class="btn btn-o" href="#daftar" data-close>Ya, Amankan Prioritas</a></div>
 </dialog>
 
 <dialog class="pop" id="d-lokasi" aria-labelledby="t-lokasi">
-  <div class="dh"><div class="stk"><img src="assets/crops/kota-1.jpg" alt=""></div><div><div class="bab">Babak 5 · Lokasi &amp; akses</div><h3 id="t-lokasi">Tengah Kota, Dekat ke Mana-mana</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div class="stk"><img src="assets/crops/kota-1.jpg" alt=""></div><div><div class="bab">Lokasi Strategis</div><h3 id="t-lokasi">Tengah Kota, Dekat ke Mana-mana</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="ttime">
       <div class="tt"><b>5<small> mnt</small></b><span>KRL Tebet &amp; Jatinegara</span></div>
@@ -848,7 +871,7 @@ dialog.pop::backdrop{background:rgba(15,40,70,.55);backdrop-filter:blur(4px)}
 </dialog>
 
 <dialog class="pop" id="d-syarat" aria-labelledby="t-syarat">
-  <div class="dh"><div class="stk"><img src="assets/crops/langka-2.jpg" alt=""></div><div><div class="bab">Babak 6 · Syarat &amp; berkas</div><h3 id="t-syarat">Centang yang Cocok Sama Kondisimu</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div class="stk"><img src="assets/crops/langka-2.jpg" alt=""></div><div><div class="bab">Syarat &amp; Berkas</div><h3 id="t-syarat">Cek Syarat KPA Subsidi</h3></div><button class="dx" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="self" id="self">
       <label><input type="checkbox"> Saya WNI</label>
@@ -880,8 +903,12 @@ const rp=n=>'Rp'+Math.round(n).toLocaleString('id-ID');
 const nav=$('#nav'),mbar=$('#mbar'),daftar=$('#daftar');
 let daftarVisible=false;
 new IntersectionObserver(e=>{daftarVisible=e[0].isIntersecting;onScroll()},{threshold:.15}).observe(daftar);
-function onScroll(){const y=scrollY;nav.classList.toggle('scrolled',y>10);mbar.classList.toggle('show',y>500&&!daftarVisible)}
+let sTick=false;
+function onScroll(){if(sTick)return;sTick=true;requestAnimationFrame(()=>{sTick=false;const y=scrollY;nav.classList.toggle('scrolled',y>10);mbar.classList.toggle('show',y>500&&!daftarVisible)})}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* pause decorative animations off-screen */
+const pio=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('anim-off',!e.isIntersecting)),{rootMargin:'100px 0px'});
+$$('.hero,.story,.day,.fac-mq,#kenalan,#daftar').forEach(el=>pio.observe(el));
 
 /* count-up */
 function countUp(el){
@@ -918,13 +945,13 @@ function calc(){
   di.forEach((d,i)=>{d.style.display=i<rows*cols?'':'none';d.classList.toggle('on',i<m)});
   $('#dotsCap').textContent='Tiap kotak = 1 bulan bayar kos. '+m+' bulan, '+m+' kali transfer.';
 }
-rent.addEventListener('input',calc);yrs.addEventListener('input',calc);addEventListener('resize',calc);calc();
+rent.addEventListener('input',calc);yrs.addEventListener('input',calc);let rT=false;addEventListener('resize',()=>{if(rT)return;rT=true;requestAnimationFrame(()=>{rT=false;calc()})},{passive:true});calc();
 
 /* dialogs */
-$$('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById(b.dataset.open);d.showModal();d.querySelector('.db').scrollTop=0;d.querySelectorAll('[data-count]').forEach(countUp)}));
+$$('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById(b.dataset.open);if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');d.querySelector('.db').scrollTop=0;d.querySelectorAll('[data-count]').forEach(countUp)}));
 $$('dialog.pop').forEach(d=>{
   d.addEventListener('click',e=>{if(e.target===d)d.close()});
-  d.querySelectorAll('[data-close]').forEach(c=>c.addEventListener('click',()=>d.close()));
+  d.querySelectorAll('[data-close]').forEach(c=>c.addEventListener('click',()=>{if(d.close)d.close();else d.toggleAttribute('open',false)}));
   d.addEventListener('close',()=>document.body.style.overflow='');
   new MutationObserver(()=>{document.body.style.overflow=d.open?'hidden':''}).observe(d,{attributes:true,attributeFilter:['open']});
 });

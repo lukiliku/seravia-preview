@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Seravia at Bassura City — Alamat Jakarta, Kualitas Superblok</title>
+<title>Seravia at Bassura City — Apartemen FLPP di Superblok Jakarta Timur</title>
 <meta name="description" content="Seravia at Bassura City: apartemen FLPP bersubsidi di superblok Bassura City, Jakarta Timur. DP mulai 1%*, bunga tetap 6%*, tenor hingga 30 tahun*. S&K berlaku.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,11 +51,11 @@ h2 em,h1 em{font-style:italic;color:var(--gold2);font-weight:500}
 .btn.ghost:hover{border-color:var(--gold);color:var(--gold2);box-shadow:none}
 .btn .ar{transition:transform .4s var(--ease)}
 .btn:hover .ar{transform:translateX(4px)}
-.tlink{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;padding-bottom:4px;border-bottom:1px solid var(--line);transition:gap .35s var(--ease),border-color .35s}
-.tlink:hover{gap:16px;border-color:var(--gold)}
+.tlink{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;padding-bottom:4px;border-bottom:1px solid var(--line);transition:border-color .35s}.tlink>span{display:inline-block;transition:transform .35s var(--ease)}.tlink:hover>span{transform:translateX(6px)}
+.tlink:hover{border-color:var(--gold)} /* no width change on hover: avoided wrap flicker in .mapf .cap */
 
 /* progress + nav */
-#prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--goldd),var(--gold2));z-index:60}
+#prog{position:fixed;top:0;left:0;height:2px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,var(--goldd),var(--gold2));z-index:60}
 nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .5s,border-color .5s,backdrop-filter .5s;border-bottom:1px solid transparent}
 nav.scr{background:rgba(9,21,35,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line2)}
 nav .in{max-width:1240px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;gap:28px}
@@ -65,7 +65,7 @@ nav .links a{color:#b9c5d2;position:relative;padding:4px 0;transition:color .3s}
 nav .links a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .4s var(--ease)}
 nav .links a:hover,nav .links a.act{color:var(--gold2)}
 nav .links a:hover::after,nav .links a.act::after{transform:scaleX(1)}
-nav .btn{padding:11px 18px;font-size:11.5px}
+nav .btn{padding:11px 18px;font-size:12px}
 
 /* hero */
 .hero{min-height:100vh;min-height:100svh;padding:108px 0 64px;display:flex;align-items:center;overflow:hidden;position:relative}
@@ -91,7 +91,7 @@ nav .btn{padding:11px 18px;font-size:11.5px}
 .hframe .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;animation:kb 22s ease-in-out infinite alternate;transform-origin:60% 40%}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.06) translate(-1%,1%)}}
 .hframe .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,26,43,.75))}
-.hframe figcaption{position:absolute;left:22px;right:22px;bottom:18px;z-index:2;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream);display:flex;justify-content:space-between;gap:10px}
+.hframe figcaption{position:absolute;left:22px;right:22px;bottom:18px;z-index:2;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream);display:flex;justify-content:space-between;gap:10px}
 .hframe figcaption b{color:var(--gold2);font-weight:600}
 .scrollcue{position:absolute;left:50%;bottom:24px;z-index:2;width:1px;height:56px;background:linear-gradient(var(--gold),transparent);transform:translateX(-50%);animation:cue 2.4s ease-in-out infinite}
 @keyframes cue{0%{transform:translateX(-50%) scaleY(0);transform-origin:top}50%{transform:translateX(-50%) scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:translateX(-50%) scaleY(0);transform-origin:bottom}}
@@ -109,7 +109,7 @@ nav .btn{padding:11px 18px;font-size:11.5px}
 .quote em{color:var(--gold2)}
 .facts{list-style:none;border-top:1px solid var(--line)}
 .facts li{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line2);font-size:15px}
-.facts li span{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);padding-top:3px}
+.facts li span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);padding-top:3px}
 .facts li b{font-weight:500;color:#eef1f4}
 .kact{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-top:40px}
 .rare{margin-top:96px;display:grid;grid-template-columns:.8fr 1.2fr;border:1px solid var(--line);background:linear-gradient(135deg,rgba(224,169,97,.06),transparent 60%);cursor:pointer;transition:border-color .5s,background .5s}
@@ -141,7 +141,7 @@ nav .btn{padding:11px 18px;font-size:11.5px}
 .tease .pair{display:flex;gap:6px}
 .tease .pair img{width:92px;height:132px;object-fit:cover;filter:saturate(.85)}
 .tease .pair.w img{width:118px;height:90px}
-.tease small{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.tease small{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 .tease h4{font-size:26px;margin:8px 0 6px}
 .tease p{font-size:14px;color:var(--mute)}
 
@@ -160,7 +160,7 @@ nav .btn{padding:11px 18px;font-size:11.5px}
 .links2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
 .lk{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:22px 24px;border:1px solid var(--line2);transition:border-color .45s,background .45s}
 .lk:hover{border-color:var(--gold);background:rgba(224,169,97,.05)}
-.lk small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.lk small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .lk b{font-family:var(--serif);font-size:23px;font-weight:500;color:#f7f1e6;line-height:1.2;margin-top:6px}
 .lk span{margin-top:12px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
 
@@ -181,7 +181,7 @@ nav .btn{padding:11px 18px;font-size:11.5px}
 .strat img{width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0 auto;outline:1px solid var(--line);outline-offset:6px;transition:outline-offset .5s var(--ease),outline-color .5s}
 .strat figure:hover img{outline-offset:10px;outline-color:var(--gold)}
 .strat figcaption{margin-top:20px;font-family:var(--serif);font-size:22px;color:#f7f1e6}
-.strat figcaption small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.strat figcaption small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 
 /* unit */
 .tabs{display:inline-flex;margin-top:44px;border:1px solid var(--line)}
@@ -196,9 +196,9 @@ nav .btn{padding:11px 18px;font-size:11.5px}
 .stage .pln{object-fit:contain;background:#fbf7f0;padding:10px;opacity:0}
 .stage.plan .pln{opacity:1}.stage.plan .int{opacity:0}
 .stage .vw{position:absolute;left:16px;top:16px;z-index:2;display:flex;background:rgba(9,21,35,.8);backdrop-filter:blur(8px);border:1px solid var(--line)}
-.stage .vw button{padding:8px 14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream)}
+.stage .vw button{padding:8px 14px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream)}
 .stage .vw button.on{color:var(--ink);background:var(--gold2)}
-.stage .zoom{position:absolute;right:16px;bottom:16px;z-index:2;padding:8px 14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:rgba(9,21,35,.85);color:var(--gold2);border:1px solid var(--line);display:none}
+.stage .zoom{position:absolute;right:16px;bottom:16px;z-index:2;padding:8px 14px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;background:rgba(9,21,35,.85);color:var(--gold2);border:1px solid var(--line);display:none}
 .stage.plan .zoom{display:block}
 .uinfo h3{font-size:54px}
 .uinfo .area{font-family:var(--serif);font-size:30px;color:var(--gold2);margin-top:8px}
@@ -222,7 +222,7 @@ nav .btn{padding:11px 18px;font-size:11.5px}
 .gal img{height:100%;width:auto;user-select:none;-webkit-user-drag:none;transition:filter .6s}
 .gal figure:hover img{filter:brightness(1.06)}
 .gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;background:linear-gradient(transparent,rgba(9,21,35,.85));font-family:var(--serif);font-size:21px;color:#fff}
-.gal figcaption small{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+.gal figcaption small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
 
 /* fasilitas */
 .fgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:64px}
@@ -232,13 +232,13 @@ nav .btn{padding:11px 18px;font-size:11.5px}
 .secure{display:flex;flex-wrap:wrap;justify-content:center;gap:0;margin-top:46px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
 .secure span{padding:18px 30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--cream)}
 .secure span+span{border-left:1px solid var(--line2)}
-.secure span::before{content:"◆";color:var(--gold);font-size:8px;margin-right:12px;vertical-align:2px}
+.secure span::before{content:"◆";color:var(--gold);font-size:12px;margin-right:12px;vertical-align:2px}
 
 /* faq */
 .fqgrid{display:grid;grid-template-columns:.75fr 1.25fr;gap:72px}
 .fqside{position:sticky;top:110px;align-self:start}
 .cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
-.cats button{padding:8px 16px;border:1px solid var(--line2);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);transition:all .35s}
+.cats button{padding:8px 16px;border:1px solid var(--line2);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);transition:all .35s}
 .cats button:hover{color:var(--gold2);border-color:var(--line)}
 .cats button.on{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
 .qa{border-bottom:1px solid var(--line2)}
@@ -259,13 +259,13 @@ nav .btn{padding:11px 18px;font-size:11.5px}
 .frgrid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
 .steps{list-style:none;margin-top:40px;counter-reset:s}
 .steps li{counter-increment:s;display:flex;gap:20px;padding:16px 0;border-bottom:1px solid var(--line2);font-size:15px;color:#e3e8ee}
-.steps li::before{content:counter(s,upper-roman);font-family:var(--serif);color:var(--gold2);font-size:20px;min-width:34px;line-height:1.3}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);color:var(--gold2);font-size:20px;min-width:34px;line-height:1.3}
 .fcard{border:1px solid var(--line);padding:44px;background:rgba(14,32,51,.7);position:relative}
 .fcard::before{content:"";position:absolute;inset:8px;border:1px solid var(--line2);pointer-events:none}
 .fcard h3{font-size:32px}
 .fcard .sub{color:var(--mute);font-size:14px;margin-top:6px}
 .fld{margin-top:22px;position:relative}
-.fld label{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.fld label{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
 .fld input,.fld select{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(243,233,215,.25);padding:10px 0;color:#f4f1ea;font-size:16px;outline:none;transition:border-color .35s;border-radius:0;-webkit-appearance:none;appearance:none}
 .fld select{background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 7px) 55%;background-size:5px 5px;background-repeat:no-repeat;cursor:pointer}
 .fld select option{background:var(--ink2);color:#f4f1ea}
@@ -288,7 +288,7 @@ footer .fg{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start
 footer img{height:46px;width:auto;filter:brightness(0) invert(.9)}
 footer .tag{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold2);margin-top:18px}
 footer b{color:#dbe2ea;font-weight:600}
-footer .fine{margin-top:44px;padding-top:22px;border-top:1px solid var(--line2);font-size:11.5px;color:#5d7083}
+footer .fine{margin-top:44px;padding-top:22px;border-top:1px solid var(--line2);font-size:12px;color:#5d7083}
 
 /* mobile bar */
 .mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(9,21,35,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .5s var(--ease)}
@@ -296,7 +296,7 @@ footer .fine{margin-top:44px;padding-top:22px;border-top:1px solid var(--line2);
 .mbar .btn{width:100%;justify-content:center;padding:14px}
 
 /* dialogs */
-dialog{margin:auto;padding:0;border:1px solid var(--line);background:var(--ink2);color:var(--txt);width:min(760px,calc(100vw - 28px));max-height:min(88vh,900px);overflow:hidden;box-shadow:0 40px 120px -30px rgba(0,0,0,.8)}
+dialog{margin:auto;padding:0;border:1px solid var(--line);background:var(--ink2);color:var(--txt);width:min(760px,calc(100vw - 28px));max-height:min(88vh,900px);max-height:min(88dvh,900px);overflow:hidden;box-shadow:0 40px 120px -30px rgba(0,0,0,.8)}
 dialog:focus,dialog:focus-visible,.dl:focus{outline:none}
 dialog.wide{width:min(980px,calc(100vw - 28px))}
 dialog::backdrop{background:rgba(4,10,18,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
@@ -306,7 +306,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 @keyframes bdf{from{opacity:0}to{opacity:1}}
 .dl{max-height:inherit;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--goldd) transparent}
 .dh{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;gap:20px;align-items:flex-start;padding:30px 40px 22px;background:linear-gradient(var(--ink2) 80%,rgba(14,32,51,0))}
-.dh small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.dh small{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 .dh h3{font-size:clamp(26px,3.2vw,36px);margin-top:8px}
 .x{flex:0 0 44px;width:44px;height:44px;border:1px solid var(--line);color:var(--gold2);font-size:22px;line-height:1;transition:background .3s,color .3s,transform .4s var(--ease)}
 .x:hover{background:var(--gold);color:var(--ink);transform:rotate(90deg)}
@@ -321,7 +321,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 .lkg div{background:var(--ink2);padding:24px;display:flex;flex-direction:column;gap:14px}
 .lkg img{width:104px;height:104px;object-fit:cover;outline:1px solid var(--line);outline-offset:4px}
 .lkg .glyph{width:104px;height:104px;outline:1px solid var(--line);outline-offset:4px;background:linear-gradient(135deg,var(--gold2),var(--amber));color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--serif);font-size:40px;font-weight:600;line-height:1}
-.lkg .glyph small{font-family:var(--sans);font-size:9.5px;letter-spacing:.14em;font-weight:700;margin-top:6px}
+.lkg .glyph small{font-family:var(--sans);font-size:12px;letter-spacing:.14em;font-weight:700;margin-top:6px}
 .lkg b{font-family:var(--serif);font-size:30px;color:var(--gold2);font-weight:500;line-height:1}
 .lkg p{font-size:14.5px;color:#e5eaef;line-height:1.5}
 .close{text-align:center;font-family:var(--serif);font-size:26px;color:#f2ede4;margin-top:28px;line-height:1.3}
@@ -338,11 +338,11 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 .c4 span{display:block;font-size:12.5px;color:#d5dce4}
 .vs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line2);border:1px solid var(--line2)}
 .vs>div{background:var(--ink2);padding:16px 20px;font-size:14.5px;color:#cfd7e0}
-.vs .hd{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);padding:14px 20px}
+.vs .hd{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);padding:14px 20px}
 .vs .hd.g{color:var(--gold2)}
 .vs .b{color:#f3efe7;background:linear-gradient(90deg,rgba(224,169,97,.07),transparent),var(--ink2)}
 .vs .s::before{content:"—";color:#6d8096;margin-right:10px}
-.vs .b::before{content:"◆";color:var(--gold);font-size:9px;margin-right:12px;vertical-align:2px}
+.vs .b::before{content:"◆";color:var(--gold);font-size:12px;margin-right:12px;vertical-align:2px}
 .faces{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;margin-bottom:22px}
 .faces img{width:100%;height:240px;object-fit:cover;object-position:50% 20%;border:1px solid var(--line2)}
 .faces span{font-family:var(--serif);font-style:italic;font-size:30px;color:var(--gold2)}
@@ -351,7 +351,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 .ba>div.a{border-color:var(--line);background:rgba(224,169,97,.04)}
 .ba img{width:100%;aspect-ratio:285/217;object-fit:cover}
 .ba h4{font-size:24px;margin-top:16px}
-.ba h4 small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.ba h4 small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
 .ba .a h4 small{color:var(--gold)}
 .ba ul{list-style:none;margin-top:12px}
 .ba li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line2);font-size:13.5px}
@@ -372,13 +372,13 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 .flow div{background:var(--ink2);padding:14px 16px;font-size:13.5px;color:#e2e7ec}
 .flow b{display:block;font-family:var(--serif);color:var(--gold2);font-size:20px;font-weight:500}
 .ptabs{display:flex;flex-wrap:wrap;border:1px solid var(--line);width:max-content;max-width:100%}
-.ptabs button{padding:10px 18px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.ptabs button{padding:10px 18px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 .ptabs button+button{border-left:1px solid var(--line2)}
 .ptabs button.on{background:var(--gold);color:var(--ink);font-weight:700}
 .pimg{width:100%;margin-top:20px;border:1px solid var(--line2);aspect-ratio:1920/1620;object-fit:cover;background:var(--ink3)}
 .plist{list-style:none;columns:2;column-gap:28px;margin-top:16px}
 .plist li{padding:8px 0 8px 22px;position:relative;font-size:14px;border-bottom:1px solid var(--line2);break-inside:avoid}
-.plist li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:8px;top:13px}
+.plist li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:12px;top:13px}
 .denahbig{width:100%;max-width:640px;margin:0 auto;background:#fbf7f0;padding:16px}
 
 /* responsive */
@@ -403,7 +403,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
   body{font-size:15px}
   nav .in{padding:12px 18px;gap:12px}
   nav .logo img{height:34px}
-  nav .btn{padding:9px 12px;font-size:10.5px;letter-spacing:.1em}
+  nav .btn{padding:9px 12px;font-size:12px;letter-spacing:.1em}
   .hero h1{font-size:44px}
   .hframe{width:calc(100% - 20px);max-width:320px}
   .hframe .ph{aspect-ratio:355/330}
@@ -432,7 +432,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
   .strat{grid-template-columns:1fr 1fr;gap:36px 16px}
   .strat img{width:104px;height:104px}
   .tabs{display:flex;width:100%}
-  .tabs button{flex:1;padding:13px 6px;font-size:11px;letter-spacing:.1em}
+  .tabs button{flex:1;padding:13px 6px;font-size:12px;letter-spacing:.1em}
   .uinfo h3{font-size:44px}
   .ghead h3{font-size:30px}
   .ghead .nav2{display:none}
@@ -440,7 +440,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
   footer{padding-bottom:120px}
   .gal figure{height:210px}
   .fgrid{grid-template-columns:repeat(3,1fr);gap:10px}
-  .secure span{padding:14px 16px;font-size:11px;flex:1 1 45%;text-align:center}
+  .secure span{padding:14px 16px;font-size:12px;flex:1 1 45%;text-align:center}
   .secure span+span{border-left:0}
   .qa button{font-size:20px}
   .qa .ans p{padding-right:8px}
@@ -454,7 +454,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
   .lkg{grid-template-columns:1fr 1fr}
   .lkg div{padding:18px 14px}
   .lkg img,.lkg .glyph{width:76px;height:76px}
-  .lkg .glyph{font-size:30px}.lkg .glyph small{font-size:7.5px;letter-spacing:.08em}
+  .lkg .glyph{font-size:30px}.lkg .glyph small{font-size:12px;letter-spacing:.08em}
   .lkg p{font-size:13px}
   .c4{grid-template-columns:1fr 1fr}
   .vs>div{padding:12px 12px;font-size:13px}
@@ -476,6 +476,37 @@ dialog[open]::backdrop{animation:bdf .5s ease}
   .hframe .ph img{animation:none}
   html{scroll-behavior:auto}
 }
+/* mobile-perf v1 */
+@media (max-width:760px),(pointer:coarse){
+  *,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+}
+/* visual-qa v1 (variant e) */
+h1,h2,h3,h4,.quote,.close{text-wrap:balance}
+.lede,.card p,.tease p,.prose p{text-wrap:pretty}
+.dh small{display:block;line-height:1.5}
+@media (max-width:600px){
+  .label{letter-spacing:.2em;gap:12px;line-height:1.5}
+  .label::before{width:28px;flex:0 0 28px}
+  .secure span{padding:14px 6px;letter-spacing:.12em;white-space:nowrap}
+  .fgrid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .ptabs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line2);width:100%}
+  .ptabs button{background:var(--ink2);border-left:0!important;padding:12px 8px}
+  .ptabs button.on{background:var(--gold)}
+  .vs .hd{letter-spacing:.14em}
+  .dh small{letter-spacing:.16em}
+  .dh h3{font-size:26px}
+}
+/* mobile-perf v2 (variant e) */
+.hero.off .hframe .ph img,.hero.off .scrollcue{animation-play-state:paused}
+@media (max-width:760px),(pointer:coarse){
+  .rv{filter:none!important;transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .hframe .ph img{animation:none}
+  .btn::after{display:none}
+  dialog{box-shadow:0 20px 50px -20px rgba(0,0,0,.8)}
+  dialog[open]{animation-duration:.35s}
+}
 </style>
 </head>
 <body>
@@ -494,9 +525,9 @@ dialog[open]::backdrop{animation:bdf .5s ease}
   <div class="amb" aria-hidden="true"></div>
   <div class="wrap">
     <div>
-      <div class="label">Apartemen FLPP · Superblok Bassura City</div>
-      <h1><span class="ln"><span>Alamat Jakarta.</span></span><span class="ln"><span><em>Kualitas superblok.</em></span></span><span class="ln"><span>Harga yang masuk akal.</span></span></h1>
-      <p class="lede">Seravia at Bassura City — hunian bersubsidi di jantung Jatinegara, Jakarta Timur. Untuk kamu yang ingin memulai rumah pertama dengan alamat yang patut dibanggakan.</p>
+      <div class="label">Apartemen FLPP · Jakarta Timur</div>
+      <h1><span class="ln"><span>Alamat Jakarta.</span></span><span class="ln"><span><em>Kualitas superblok.</em></span></span></h1>
+      <p class="lede">Apartemen subsidi yang terintegrasi dengan superblok Bassura City, Jakarta Timur. Persembahan Synthesis Development, berdiri sejak 1992.</p>
       <div class="ctas">
         <a class="btn" href="#kunjungan">Jadwalkan Kunjungan <span class="ar">→</span></a>
         <a class="btn ghost" href="#unit">Lihat Tipe Unit</a>
@@ -520,13 +551,13 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 <!-- KENALI -->
 <section id="kenali">
   <div class="wrap">
-    <div class="label rv"><i>I</i> Kenali Seravia</div>
+    <div class="label rv">Tentang Seravia</div>
     <div class="kgrid">
       <div>
-        <h2 class="rv d1">Rumah pertama,<br>dengan alamat yang <em>patut dibanggakan.</em></h2>
-        <p class="quote rv d2">Subsidi tidak harus berarti jauh dari kota. Seravia hadir agar para pekerja Jakarta bisa memiliki hunian <em>di kota tempat mereka berkarya.</em></p>
+        <h2 class="rv d1">Hunian pertama di Jakarta, <em>harga subsidi.</em></h2>
+        <p class="quote rv d2">Apartemen subsidi tidak harus jauh dari kota. Di Seravia, kamu tinggal di superblok yang <em>dekat ke tempat kerja.</em></p>
         <div class="kact rv d3">
-          <button class="btn ghost" data-open="dKenali">Kisah Seravia <span class="ar">→</span></button>
+          <button class="btn ghost" data-open="dKenali">Profil Seravia <span class="ar">→</span></button>
         </div>
       </div>
       <ul class="facts rv d2">
@@ -538,12 +569,12 @@ dialog[open]::backdrop{animation:bdf .5s ease}
       </ul>
     </div>
 
-    <div class="rare rv" data-open="dLangka" role="button" tabindex="0" aria-label="Lihat 6 kesempatan langka">
+    <div class="rare rv" data-open="dLangka" role="button" tabindex="0" aria-label="Lihat 6 keunggulan Seravia">
       <div class="l">
         <div class="label">Kesempatan Langka</div>
-        <h3>Enam alasan yang jarang datang dua kali.</h3>
-        <p>Punya apartemen di tengah kota Jakarta — dalam superblok, didukung program pemerintah.</p>
-        <span class="tlink" style="margin-top:26px">Lihat keenamnya <span>→</span></span>
+        <h3>6 keunggulan Seravia, unit terbatas.</h3>
+        <p>Apartemen di tengah kota Jakarta, di dalam superblok, didukung program pemerintah.</p>
+        <span class="tlink" style="margin-top:26px">Lihat detail <span>→</span></span>
       </div>
       <ol>
         <li>Berada dalam kawasan superblok</li>
@@ -560,9 +591,9 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 <!-- KAWASAN -->
 <section id="kawasan" class="alt">
   <div class="wrap">
-    <div class="label rv"><i>II</i> Kawasan Superblok Bassura City</div>
-    <h2 class="rv d1">Kualitas superblok,<br><em>tanpa harga superblok.</em></h2>
-    <p class="lede rv d2">Mall, kuliner, hiburan, hingga stasiun — dalam satu kawasan yang telah lama hidup. Kamu tinggal menikmatinya.</p>
+    <div class="label rv">Keunggulan Kawasan</div>
+    <h2 class="rv d1">Fasilitas superblok,<br><em>harga subsidi.</em></h2>
+    <p class="lede rv d2">Mall, kuliner, hiburan, hingga stasiun ada di sekitar Bassura City. Kebutuhan harian cukup dekat dari unit.</p>
     <div class="trio">
       <article class="card rv" data-open="dWhy1">
         <div class="ph curtain"><img src="assets/crops/why-1.jpg" alt="Kamar tidur apartemen yang tertata rapi" style="object-position:50% 50%"></div>
@@ -586,7 +617,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
     <div class="duo">
       <div class="tease rv" data-open="dKawasan" role="button" tabindex="0">
         <div class="pair"><img src="assets/crops/face-luar.jpg" alt="" style="object-position:50% 18%"><img src="assets/crops/face-seravia.jpg" alt="" style="object-position:50% 18%"></div>
-        <div><small>Luar kawasan vs Seravia</small><h4>Hari yang lebih ringkas.</h4><p>Belanja, kuliner, hiburan — tanpa harus berpindah kawasan.</p></div>
+        <div><small>Luar kawasan vs Seravia</small><h4>Semua ada di satu kawasan.</h4><p>Belanja, kuliner, dan hiburan tanpa harus keluar kawasan.</p></div>
       </div>
       <div class="tease rv d1" data-open="dKomuter" role="button" tabindex="0">
         <div class="pair w"><img src="assets/crops/before.jpg" alt="" style="object-position:50% 45%"><img src="assets/crops/after.jpg" alt="" style="object-position:50% 45%"></div>
@@ -601,9 +632,9 @@ dialog[open]::backdrop{animation:bdf .5s ease}
   <div class="wrap cgrid">
     <div class="frame rv"><img class="curtain" src="assets/crops/couple.jpg" alt="Pasangan muda tersenyum menunjukkan status cicilan lunas di ponsel"></div>
     <div>
-      <div class="label rv"><i>III</i> Cicilan &amp; Pembiayaan</div>
-      <h2 class="rv d1">Kepastian adalah<br><em>kemewahan sejati.</em></h2>
-      <p class="lede rv d2">Bunga tetap sepanjang masa kredit — tak perlu khawatir fluktuasi suku bunga pasar. Besaran cicilan sudah pasti sejak awal.</p>
+      <div class="label rv">Skema Pembelian FLPP</div>
+      <h2 class="rv d1">Cicilan pasti,<br><em>bunga tetap sampai lunas.</em></h2>
+      <p class="lede rv d2">Bunga tetap 6%* sepanjang tenor, jadi besar cicilan sudah jelas sejak awal. Tidak terpengaruh naik-turun suku bunga pasar.</p>
       <p class="big rv d2">Mulai Rp1 jutaan*<small>per bulan, pasti sampai lunas</small></p>
       <div class="kv rv d3">
         <div><b>1%*</b><span>DP mulai</span></div>
@@ -613,7 +644,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
       </div>
       <div class="links2 rv d3">
         <button class="lk" data-open="dSewa"><small>Sewa vs Beli</small><b>Sama-sama bayar tiap bulan, beda cerita.</b><span>Bandingkan →</span></button>
-        <button class="lk" data-open="dSyarat"><small>KPA Subsidi FLPP</small><b>Apakah saya memenuhi syarat?</b><span>6 syarat &amp; 10 berkas →</span></button>
+        <button class="lk" data-open="dSyarat"><small>KPA Subsidi FLPP</small><b>Apakah kamu memenuhi syarat?</b><span>6 syarat &amp; 10 berkas →</span></button>
       </div>
       <p class="sk">*S&amp;K berlaku. Besaran cicilan tergantung unit &amp; persetujuan bank penyalur. Biaya lain seperti IPL, utilitas, dan administrasi dapat berlaku.</p>
     </div>
@@ -623,8 +654,8 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 <!-- LOKASI -->
 <section id="lokasi" class="alt">
   <div class="wrap">
-    <div class="label rv"><i>IV</i> Lokasi &amp; Akses</div>
-    <h2 class="rv d1">Di tengah kota,<br><em>bukan di pinggirannya.</em></h2>
+    <div class="label rv">Lokasi Strategis</div>
+    <h2 class="rv d1">5 menit ke KRL &amp; tol,<br><em>di tengah Jakarta.</em></h2>
     <div class="lgrid">
       <ul class="times rv">
         <li><b>5<small>mnt</small></b><span>Stasiun KRL Tebet &amp; Jatinegara<i>Dilalui Transjakarta</i></span></li>
@@ -637,7 +668,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
       </ul>
       <div class="mapf rv d1">
         <img src="https://synthesis-development.id/storage/sites/3/2026/12/seravia-bassura-city-peta-transportasi-jx44wx.jpg" alt="Peta transportasi sekitar Seravia Bassura City" loading="lazy">
-        <div class="cap"><span>Jl. Jenderal Basuki Rachmat No. 1A, Jatinegara<br><small>Waktu tempuh perkiraan, tergantung rute &amp; lalu lintas.</small></span><button class="tlink" data-open="dSekitar">Jelajahi sekitar <span>→</span></button></div>
+        <div class="cap"><span>Jl. Jenderal Basuki Rachmat No. 1A, Jatinegara<br><small>Waktu tempuh perkiraan, tergantung rute &amp; lalu lintas.</small></span><button class="tlink" data-open="dSekitar">Lihat peta sekitar <span>→</span></button></div>
       </div>
     </div>
     <div class="strat">
@@ -652,8 +683,8 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 <!-- UNIT -->
 <section id="unit">
   <div class="wrap">
-    <div class="label rv"><i>V</i> Tipe Unit</div>
-    <h2 class="rv d1">Tiga pilihan ruang,<br><em>satu standar.</em></h2>
+    <div class="label rv">Tipe Unit &amp; Denah</div>
+    <h2 class="rv d1">Studio, 1BR &amp; 2BR,<br><em>luas 21–39 m².</em></h2>
     <div class="tabs rv d2" role="tablist" id="tabs">
       <button role="tab" aria-selected="true">Studio</button><button role="tab" aria-selected="false">1 Bedroom</button><button role="tab" aria-selected="false">2 Bedroom</button>
     </div>
@@ -668,7 +699,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
     </div>
   </div>
   <div class="wrap">
-    <div class="ghead rv"><div><div class="label">Galeri Interior</div><h3 style="margin-top:14px">Ruang yang terasa lapang.</h3></div>
+    <div class="ghead rv"><div><div class="label">Galeri Interior</div><h3 style="margin-top:14px">Contoh penataan unit.</h3></div>
       <div class="nav2"><button id="gPrev" aria-label="Sebelumnya">←</button><button id="gNext" aria-label="Berikutnya">→</button></div></div>
   </div>
   <div class="gal rv" id="gal">
@@ -683,9 +714,9 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 <!-- FASILITAS -->
 <section id="fasilitas" class="alt">
   <div class="wrap">
-    <div class="label rv"><i>VI</i> Fasilitas</div>
-    <h2 class="rv d1">Lima belas fasilitas,<br><em>satu alamat.</em></h2>
-    <p class="lede rv d2">Berolahraga, berbelanja, bersantap — tanpa berpindah tempat. Selangkah ke Mall@Bassura.</p>
+    <div class="label rv">Fasilitas</div>
+    <h2 class="rv d1">15 fasilitas,<br><em>satu kawasan.</em></h2>
+    <p class="lede rv d2">Kolam renang, fitness center, mall, dan food court di dalam kawasan. Selangkah ke Mall@Bassura.</p>
     <div class="fgrid" id="fgrid"></div>
     <div class="secure rv"><span>Kartu akses</span><span>CCTV</span><span>Keamanan 24 jam</span><span>Parkir basement</span></div>
   </div>
@@ -695,8 +726,8 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 <section id="faq">
   <div class="wrap fqgrid">
     <div class="fqside">
-      <div class="label rv"><i>VII</i> Pertanyaan</div>
-      <h2 class="rv d1">Yang sering<br><em>ditanyakan.</em></h2>
+      <div class="label rv">FAQ</div>
+      <h2 class="rv d1">Pertanyaan<br><em>seputar Seravia.</em></h2>
       <div class="cats rv d2" id="cats"></div>
       <p class="sk rv d2" style="margin-top:28px">Belum terjawab? <a href="#kunjungan" style="color:var(--gold2);border-bottom:1px solid var(--line)">Tanyakan langsung ke tim kami</a>.</p>
     </div>
@@ -708,9 +739,9 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 <section id="kunjungan">
   <div class="wrap frgrid">
     <div>
-      <div class="label rv"><i>VIII</i> Jadwalkan Kunjungan</div>
-      <h2 class="rv d1">Lihat sendiri.<br><em>Rasakan sendiri.</em></h2>
-      <p class="lede rv d2">Pilih tanggal kunjunganmu. Tim kami akan menghubungi lewat WhatsApp untuk konfirmasi jadwal dan cek kelayakan — gratis.</p>
+      <div class="label rv">Jadwalkan Kunjungan</div>
+      <h2 class="rv d1">Lihat unitnya langsung,<br><em>cek kelayakan gratis.</em></h2>
+      <p class="lede rv d2">Pilih tanggal kunjungan. Tim kami akan menghubungi lewat WhatsApp untuk konfirmasi jadwal dan cek kelayakan KPA, gratis.</p>
       <ol class="steps rv d3">
         <li>Isi formulir minat</li>
         <li>Konsultasi &amp; cek kelayakan gratis</li>
@@ -721,8 +752,8 @@ dialog[open]::backdrop{animation:bdf .5s ease}
     </div>
     <div class="fcard rv d1" id="fcard">
       <form id="form" novalidate>
-        <h3>Kunjungan privat</h3>
-        <p class="sub">Isi sebentar, kami siapkan sisanya.</p>
+        <h3>Atur jadwal kunjungan</h3>
+        <p class="sub">Cukup 1 menit. Konfirmasi lewat WhatsApp.</p>
         <div class="fld"><label for="fNama">Nama lengkap *</label><input id="fNama" required autocomplete="name" placeholder="Nama sesuai KTP"></div>
         <div class="two">
           <div class="fld"><label for="fWa">Nomor WhatsApp *</label><input id="fWa" required inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" pattern="[0-9+ \-]{9,16}"></div>
@@ -767,7 +798,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 
 <!-- DIALOGS -->
 <dialog id="dKenali"><div class="dl">
-  <div class="dh"><div><small>Kenali Seravia</small><h3>Apartemen subsidi di jantung Jakarta Timur</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div><small>Profil Seravia</small><h3>Apartemen subsidi di jantung Jakarta Timur</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="dimg">
       <img src="assets/crops/towers-portrait.jpg" alt="Menara Bassura City">
@@ -777,12 +808,12 @@ dialog[open]::backdrop{animation:bdf .5s ease}
         <p>Berada di kawasan superblok yang telah berkembang, Seravia memberikan kemudahan menjangkau pusat perbelanjaan, fasilitas pendidikan, layanan kesehatan, transportasi umum, hingga berbagai pusat aktivitas Jakarta.</p>
       </div>
     </div>
-    <div class="dcta"><button class="btn" data-swap="dLangka">6 Kesempatan Langka <span class="ar">→</span></button></div>
+    <div class="dcta"><button class="btn" data-swap="dLangka">Lihat 6 Keunggulan <span class="ar">→</span></button></div>
   </div>
 </div></dialog>
 
 <dialog id="dLangka" class="wide"><div class="dl">
-  <div class="dh"><div><small>Kesempatan Langka</small><h3>Punya apartemen di tengah kota Jakarta</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div><small>Unit Terbatas</small><h3>6 keunggulan apartemen di tengah Jakarta</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="lkg">
       <div><img src="assets/crops/langka-1.jpg" alt=""><b>01</b><p>Berada dalam kawasan <i>superblock</i></p></div>
@@ -794,12 +825,12 @@ dialog[open]::backdrop{animation:bdf .5s ease}
     </div>
     <p class="close">Kapan lagi? <em>Beli apartemen superblok dengan skema FLPP.</em></p>
     <p class="sk" style="text-align:center">*S&amp;K berlaku</p>
-    <div class="dcta"><a class="btn" href="#kunjungan" data-close>Amankan Jadwal Kunjungan <span class="ar">→</span></a></div>
+    <div class="dcta"><a class="btn" href="#kunjungan" data-close>Jadwalkan Kunjungan <span class="ar">→</span></a></div>
   </div>
 </div></dialog>
 
 <dialog id="dWhy1"><div class="dl">
-  <div class="dh"><div><small>01 · Hunian subsidi dengan harga terjangkau</small><h3>Harga subsidi, alamat superblok</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div><small>01 · Harga Terjangkau</small><h3>Harga subsidi, alamat superblok</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <img class="dimgw" src="assets/crops/why-1.jpg" alt="Kamar tidur">
     <div class="prose"><p><b>Hunian bersubsidi dengan harga terjangkau, cicilan pasti, dan bunga tetap.</b> Wujudkan impian memiliki apartemen pertama di Jakarta melalui program FLPP.</p></div>
@@ -810,7 +841,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 </div></dialog>
 
 <dialog id="dWhy2"><div class="dl">
-  <div class="dh"><div><small>02 · Lokasi strategis di Jakarta</small><h3>Kantor makin dekat, waktu makin banyak</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div><small>02 · Lokasi Strategis</small><h3>Kantor makin dekat, waktu makin banyak</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="prose"><p><b>Lokasi strategis di Jakarta, waktu di jalan berkurang.</b> Kemudahan akses menuju berbagai kawasan strategis — Kasablanka, Kuningan, Rasuna Said, hingga Sudirman. Lebih dekat ke tempat kerja, lebih banyak waktu untuk diri sendiri &amp; keluarga.</p></div>
     <div class="c4">
@@ -824,7 +855,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 </div></dialog>
 
 <dialog id="dWhy3"><div class="dl">
-  <div class="dh"><div><small>03 · Dekat dari segala pusat aktivitas</small><h3>KRL lima menit, mall selangkah</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div><small>03 · Dekat Pusat Aktivitas</small><h3>KRL lima menit, mall selangkah</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="prose"><p><b>Tinggal di tengah kota Jakarta, dekat ke segala pusat aktivitas.</b> Stasiun KRL Tebet, Stasiun KRL Jatinegara, Tol Becakayu, dan Tol Dalam Kota dapat dicapai sekitar 5 menit; Stasiun LRT Cawang dan Whoosh (KCIC) Halim sekitar 10 menit.</p></div>
     <div class="c4">
@@ -839,11 +870,11 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 </div></dialog>
 
 <dialog id="dKawasan"><div class="dl">
-  <div class="dh"><div><small>Tinggal di luar kawasan vs tinggal di Seravia</small><h3>Kawasan terintegrasi, hari yang lebih praktis</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div><small>Luar kawasan vs Seravia</small><h3>Kawasan terintegrasi, semua kebutuhan dekat</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="faces"><img src="assets/crops/face-luar.jpg" alt="Pria tampak lelah menelepon"><span>vs</span><img src="assets/crops/face-seravia.jpg" alt="Perempuan tersenyum membawa belanjaan"></div>
     <div class="vs">
-      <div class="hd">Luar kawasan — harus berpindah untuk</div><div class="hd g">Di Seravia — semua dalam satu kawasan</div>
+      <div class="hd">Luar kawasan</div><div class="hd g">Di Seravia</div>
       <div class="s">Belanja kebutuhan</div><div class="b">Shopping</div>
       <div class="s">Cari tempat makan</div><div class="b">Kuliner</div>
       <div class="s">Nonton &amp; hiburan</div><div class="b">Hiburan</div>
@@ -854,12 +885,12 @@ dialog[open]::backdrop{animation:bdf .5s ease}
 </div></dialog>
 
 <dialog id="dKomuter"><div class="dl">
-  <div class="dh"><div><small>Less time di jalan, more time buat kamu</small><h3>Pulang jam 17:45, bukan 19:45</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
+  <div class="dh"><div><small>Less time di jalan</small><h3>Pulang jam 17:45, bukan 19:45</h3></div><button class="x" data-close aria-label="Tutup">×</button></div>
   <div class="db">
     <div class="ba">
-      <div><img src="assets/crops/before.jpg" alt="Berkendara motor di jam sibuk"><h4><small>Before · tinggal jauh</small>05:30 → 19:45</h4>
+      <div><img src="assets/crops/before.jpg" alt="Berkendara motor di jam sibuk"><h4><small>Tinggal jauh</small>05:30 → 19:45</h4>
         <ul><li><span>Jarak tempuh</span><b>±28 km sekali jalan</b></li><li><span>Waktu di jalan</span><b>±3,5 jam / hari</b></li><li><span>Dalam sebulan</span><b>±70 jam di jalan</b></li><li><span>Bensin + tol + parkir</span><b>±Rp2,8 jt / bln</b></li></ul></div>
-      <div class="a"><img src="assets/crops/after.jpg" alt="Makan malam bersama di rumah"><h4><small>After · tinggal di Seravia</small>07:30 → 17:45</h4>
+      <div class="a"><img src="assets/crops/after.jpg" alt="Makan malam bersama di rumah"><h4><small>Tinggal di Seravia</small>07:30 → 17:45</h4>
         <ul><li><span>Jarak tempuh</span><b>±4 km sekali jalan</b></li><li><span>Waktu di jalan</span><b>±30 menit / hari</b></li><li><span>Dalam sebulan</span><b>±10 jam di jalan</b></li><li><span>Bensin + tol + parkir</span><b>±Rp0,6 jt / bln</b></li></ul></div>
     </div>
     <div class="save"><div><b>±60 jam</b>kembali ke kamu tiap bulan — setara 2,5 hari penuh untuk keluarga &amp; diri sendiri.</div><div><b>±Rp2,2 jt</b>ongkos jalan lebih hemat per bulan — lebih lega untuk cicilan.</div></div>
@@ -872,7 +903,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
   <div class="db">
     <div class="vs" id="vsRows"><div class="hd">Sewa / ngekos</div><div class="hd g">Beli di Seravia</div></div>
     <p class="close">Bayarnya sama-sama tiap bulan, <em>bedanya yang satu jadi milikmu.</em></p>
-    <div class="dcta"><a class="btn" href="#kunjungan" data-close>Saya Mau Berhenti Ngekos <span class="ar">→</span></a></div>
+    <div class="dcta"><a class="btn" href="#kunjungan" data-close>Cek Kelayakan Gratis <span class="ar">→</span></a></div>
   </div>
 </div></dialog>
 
@@ -892,7 +923,7 @@ dialog[open]::backdrop{animation:bdf .5s ease}
       <li>Surat pernyataan belum pernah menerima subsidi perumahan</li><li>Surat pemesanan unit dari pengembang</li>
     </ol>
     <h4 class="dsub">Langkahnya</h4>
-    <div class="flow"><div><b>I</b>Isi formulir minat</div><div><b>II</b>Konsultasi &amp; cek kelayakan gratis</div><div><b>III</b>Pilih unit</div><div><b>IV</b>Pengajuan KPA ke bank penyalur</div></div>
+    <div class="flow"><div><b>1</b>Isi formulir minat</div><div><b>2</b>Konsultasi &amp; cek kelayakan gratis</div><div><b>3</b>Pilih unit</div><div><b>4</b>Pengajuan KPA ke bank penyalur</div></div>
     <div class="dcta"><a class="btn" href="#kunjungan" data-close>Cek Kelayakan Gratis <span class="ar">→</span></a></div>
   </div>
 </div></dialog>
@@ -935,17 +966,26 @@ if(!RM){const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecti
   const st=t=>{const p=Math.min(1,(t-t0)/1600);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st)};el.textContent='0';requestAnimationFrame(st);cio.unobserve(el)}),{threshold:.6});
   $$('[data-count]').forEach(el=>cio.observe(el));}
 
-/* scroll: nav, progress, parallax, mobile bar, active link */
+/* scroll: nav, progress, parallax, mobile bar, active link (no layout reads in the scroll loop) */
 const nav=$('#nav'),prog=$('#prog'),mbar=$('#mbar'),hf=$('#hframe'),amb=$('.hero .amb');
+const COARSE=matchMedia('(pointer:coarse), (max-width:760px)').matches;
 const secs=['kenali','kawasan','cicilan','lokasi','unit','fasilitas','faq'].map(id=>document.getElementById(id));
-let tick=false;
-function onScroll(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
-  prog.style.width=(h>0?y/h*100:0)+'%';nav.classList.toggle('scr',y>40);
-  const fy=$('#kunjungan').getBoundingClientRect().top;mbar.classList.toggle('show',y>innerHeight*.7&&fy>innerHeight*.6);
-  if(!RM&&y<innerHeight*1.2){hf.style.transform=`translateY(${y*-.06}px)`;amb.style.transform=`translateY(${y*.25}px)`}
-  let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});
-  $$('nav .links a').forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+cur));tick=false}
+const navA=$$('nav .links a');let formNear=false,vh=innerHeight,docH=0;
+const measure=()=>{vh=innerHeight;docH=document.documentElement.scrollHeight-vh};
+addEventListener('resize',measure,{passive:true});addEventListener('load',measure);measure();
+let tick=false,scr=null,shown=null;
+new IntersectionObserver(es=>es.forEach(e=>{formNear=e.isIntersecting;shown=null;onScroll()}),{rootMargin:'0px 0px -40% 0px'}).observe($('#kunjungan'));
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;navA.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-35% 0px -60% 0px'});
+secs.forEach(s=>sio.observe(s));
+function onScroll(){const y=scrollY;
+  prog.style.transform=`scaleX(${docH>0?Math.min(1,y/docH):0})`;
+  const sc=y>40;if(sc!==scr){scr=sc;nav.classList.toggle('scr',sc)}
+  const sh=y>vh*.7&&!formNear;if(sh!==shown){shown=sh;mbar.classList.toggle('show',sh)}
+  if(!RM&&!COARSE&&y<vh*1.2){hf.style.transform=`translateY(${y*-.06}px)`;amb.style.transform=`translateY(${y*.25}px)`}
+  tick=false}
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+/* pause decorative infinite animations when hero is off-screen */
+const hero=$('.hero');new IntersectionObserver(([e])=>hero.classList.toggle('off',!e.isIntersecting)).observe(hero);
 
 /* units */
 const units=[
