@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Seravia Bassura City — Hunian Pertama untuk Keluarga Kecil di Jakarta Timur</title>
 <meta name="description" content="Apartemen FLPP bersubsidi di superblok Bassura City, Jakarta Timur. DP mulai 1%*, bunga tetap 6%*, tenor hingga 30 tahun*. S&K berlaku.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -150,8 +150,8 @@ nav .btn{padding:11px 20px;font-size:14.5px}
 .pc p{font-size:13.5px;color:var(--ink2)}
 .flat{margin-top:26px;background:#fff;border-radius:24px;padding:20px 22px;box-shadow:var(--sh)}
 .flat h4{font-weight:900;font-size:15.5px}
-.flat svg{width:100%;height:auto;margin-top:8px}
-.flat .lg{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--ink2);font-weight:700;margin-top:6px}
+.flat svg{width:100%;height:auto;margin-top:8px;font-family:Nunito,system-ui,sans-serif;max-width:560px;display:block}@media(max-width:600px){.flat svg text{font-size:17px}.flat svg text.mid{display:none}}
+.flat .lg{display:block;font-size:14px;line-height:1.5;color:var(--ink2);font-weight:700;margin-top:6px}
 .flat .lg i{display:inline-block;width:18px;height:4px;border-radius:3px;vertical-align:middle;margin-right:6px}
 .flat path.dr{stroke-dasharray:700;stroke-dashoffset:700;transition:stroke-dashoffset 1.8s ease}
 .flat.in path.dr{stroke-dashoffset:0}
@@ -594,14 +594,22 @@ dialog.fb[open]{position:fixed;inset:0;z-index:100;display:block;margin:auto;hei
         <div class="pc rv d3"><b><span data-count="100">100</span><small>%*</small></b><h4>Bebas PPN & BPHTB</h4><p>Sesuai ketentuan yang berlaku</p></div>
       </div>
       <div class="flat rv">
-        <h4>Sewa bisa naik, cicilan tetap datar</h4>
-        <svg viewBox="0 0 400 110" aria-label="Ilustrasi: biaya sewa cenderung naik, cicilan bunga tetap datar">
-          <path d="M10 100H392" stroke="#f1dcc0" stroke-width="2"/>
-          <path class="dr" d="M10 82 C 60 80, 80 74, 120 70 S 190 58, 230 50 S 320 30, 390 14" fill="none" stroke="#d99a72" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 0"/>
-          <path class="dr" d="M10 66 H390" fill="none" stroke="#10696a" stroke-width="5" stroke-linecap="round"/>
-          <circle cx="390" cy="66" r="7" fill="#10696a"/><text x="330" y="88" font-family="Caveat" font-size="20" fill="#10696a">lunas!</text>
+        <h4>Sewa naik tiap tahun. Cicilan tetap sampai lunas.</h4>
+        <svg viewBox="0 0 380 186" role="img" aria-label="Ilustrasi: biaya sewa naik tiap tahun, cicilan bunga tetap sama sampai lunas">
+          <text x="34" y="14" font-size="12" fill="#8a7563" font-weight="700">Biaya per bulan</text>
+          <path d="M34 22V150H330" fill="none" stroke="#e6cfb3" stroke-width="2"/>
+          <path d="M28 30L34 20L40 30" fill="none" stroke="#e6cfb3" stroke-width="2"/>
+          <path class="dr" d="M40 114H96V90H152V80H208V68H264V56H320" fill="none" stroke="#d98a5c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+          <path class="dr" d="M40 100H320" fill="none" stroke="#10696a" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="320" cy="100" r="7" fill="#10696a"/>
+          <text x="320" y="48" text-anchor="end" font-size="13" font-weight="800" fill="#b8643a">Sewa: naik tiap tahun</text>
+          <text x="320" y="124" text-anchor="end" font-size="13" font-weight="800" fill="#10696a">Cicilan: tetap*</text>
+          <text x="332" y="104" font-size="13" font-weight="900" fill="#10696a">Lunas</text>
+          <text x="40" y="170" font-size="12" fill="#8a7563">Sekarang</text>
+          <text class="mid" x="180" y="170" text-anchor="middle" font-size="12" fill="#8a7563">Tahun-tahun berikutnya</text>
+          <text x="320" y="170" text-anchor="end" font-size="12" fill="#8a7563">Akhir tenor</text>
         </svg>
-        <div class="lg"><span><i style="background:#d99a72"></i>Sewa: bisa naik tiap tahun</span><span><i style="background:#10696a"></i>Cicilan bunga tetap*: pasti sampai lunas</span></div>
+        <p class="lg">Setelah lunas, unit jadi milikmu. Uang sewa tidak pernah kembali. <span style="font-weight:400">Ilustrasi, bukan angka sebenarnya.</span></p>
       </div>
       <div class="tz2">
         <button class="tz rv" data-open="d-sewa"><span class="tag">Sewa vs Beli</span><h3>Sama-sama Bayar Tiap Bulan, Beda Cerita</h3><span class="go">Bandingkan <span class="ar">→</span></span></button>
